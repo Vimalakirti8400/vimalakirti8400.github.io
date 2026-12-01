@@ -1,0 +1,219 @@
+Entering the Kālacakra (Kālacakrāvatāra)
+
+Entering the Kālacakra, known in Sanskrit as the Kālacakrāvatāra and in Tibetan as Dus kyi 'khor lo la 'jug pa, is a short treatise on the astronomical and calendrical calculations that form part of the Kālacakra system. It opens with homage to the youthful Mañjuśrī, then praises the Victor as the union of wisdom and compassion and invokes the planets and stars, which bring both prosperity and decline. The author explains that non-Buddhist teachers have kept their methods of calculation hidden, and that earlier summaries of computation have not been understood. He therefore sets out to explain these methods clearly, in the manner of a practical computational manual. The work is Toh 1383 in the Tengyur, where it belongs among the Indian treatises and commentaries associated with the tantras, specifically the Kālacakra literature.
+
+In the language of India: kālacakra avatāra nāma. In the language of Tibet: Entering the Kālacakra.
+
+Homage to the noble Mañjuśrī, the youthful one.
+
+Wisdom and compassion nondual, bliss without end,
+a form free of concepts that holds manifold aspects,
+a body whose nature is the formless, form, and the rest:
+I bow to the Victor, the innate nature of all beings.
+
+They bestow every glory of the sky without remainder,
+and they show both prosperity and decline;
+they make things clear, like the inner state of the Tathāgatas.
+May those planets and stars first be victorious over darkness.
+
+Here, the tīrthikas, impaired by miserliness, have kept their doctrine of calculation hidden. Although many elaborations of brief computational works have been produced, it is not understood, and therefore I shall now teach it.
+
+First, subtract four hundred and sixty-three. Whatever number of years has elapsed, each year beginning with the month of Caitra and counted from the first day of the bright fortnight, add those years to it at that time. Subtracting one hundred and eighty-two from that gives the constant of the corrected year. Multiplying that by the sun, twelve, gives the sum of months. To it add the months, beginning with Caitra, that have elapsed from the first day of the bright fortnight up to the end of the new moon. Set this down in two places. Multiply the lower by four, divide by sky, fire and moon, that is, one hundred and thirty, and discard the remainder. When the quotient is added to the upper, the upper becomes the sum of corrected months.
+
+When two middle summer months occur, the year is to be reckoned with thirteen months. The two months are counted as one, and are not to be inserted into the Caitra count either.
+
+Then set the sum of corrected months down in three places. Multiply the middle sum by hand and the crested one, that is, thirty-two, and reduce the lower by what is obtained with six. If there is a remainder from the division, then too reduce by the portion obtained with six. Here, add thirty to the lower and divide by sixty, and put the quotient, with two added, into the upper. The remainder of the division becomes the sum of daṇḍas. The remainder of the upper divided by seven becomes the sum of weekdays. The quotient is of no use.
+
+Again, add one hundred and twelve to the sum of corrected months and set it down in two places. Divide the lower by time and sun, that is, one hundred and twenty-six, and the remainder becomes the fractional part of the whole steps. Add five to the quotient and add it to the upper multiplied by two. Then divide the upper by twenty-eight, and the remainder becomes the whole steps. Here the sums of weekdays and daṇḍas, the whole steps, and the fractional parts of the whole are to be written in order, each below the one before.
+
+Multiply the corrected months, placed in the middle of the three places, by Īśvara, that is, eleven. Divide the lower by thirty-nine, add two to the quotient, and subtract it. Divide by sixty, and the remainder is to be known as the daṇḍas of the lunar mansion. The quotient is to be added to the upper multiplied by two. Then divide the upper by twenty-seven, and the remainder is to be known as the sum of lunar mansions. Here the sum of the daṇḍas of the lunar mansion is to be written below the sum of lunar mansions.
+
+When the years have not been entered into the sum of years, nor the months into the sum of corrected months, then for each month add, in order, one, thirty-two, two and one to the weekday, the daṇḍas, the whole steps and the fractional parts of the whole. To the lunar mansion and its daṇḍas add two and Rudra, that is, eleven. If the years and so forth have been entered, then only the other procedure, the sum of weekdays and the rest, is to be carried out.
+
+For the weekday of each day, and for the sake of the elapsed portion of the lunar day, the elapsed lunar days of the present month, counted from the first day of the bright fortnight, together with the present lunar day, are added according to their number, subtracted, and added again, in the weekday, the daṇḍas and the steps.
+
+When the whole steps are divided by fourteen, if the quotient is two or four, or if nothing is obtained, know it as an even sum. If one or three is obtained, it is uneven. Nothing more than this is obtained, because the whole steps never exceed twenty-seven, and even together with thirty lunar days they never exceed fifty-seven. If it is even, the steps of the moon are to be added; if uneven, they are to be subtracted.
+
+As for the remainder of the division:
+
+At void, void, that is, pure; at the moon, thirteen; at the steps, five; axe; at the eye and the sun, the directions;
+eleven at fire; ten at what is called the lunar day; at the ocean, twenty steps less one;
+five, and at the hole, twenty-two; at time and wealth; at the Victor, the seventh, twenty-five.
+There, by the division of the sun, adding and subtracting the day-maker, it becomes perfectly clear.
+
+"Pure" means that nothing is added or subtracted. "There" means in the sum of daṇḍas. "By the division of the sun" refers to those that have become the steps of the sun: the sun's debt is also its debt, and the sun's wealth is also its wealth. This is the division of the sun. What is being said is this: by the method to be explained, the quotient obtained by dividing by the elements and so on is added or discarded, and however many running steps of the sun there are in total, that amount is called the ravika. If it is added to the sun's elapsed portion, then it is also added to the ghaṭikās of the weekday. Or if it is subtracted from the sun's elapsed portion, it is also to be subtracted.
+
+The steps of the moon, too, are: "element and element, arrow, Veda, fire, hand and moon, in the front portion and at the back as well. In the front portion they go in order from the top. Then, having drawn a straight line down the middle, come to the back and write the fourteen in reverse order, beginning with the moon." Here the steps of all the planets are set out. The steps of all the planets are of the nature of daṇḍas alone.
+
+Here, what is indicated by the remainder of division by fourteen is the running step. The one above it is where the planet is running, that is, the one it has entered. Multiply the fractional part of the whole by it and divide by one hundred and twenty-six. Take the quotient, and the palas and so forth obtained by multiplying the remainder by sixty and so on and dividing. In the first half of the seven, this is the elapsed step. In the latter half, discard it, and then add or subtract the elapsed step at the place of the daṇḍas of the sun's weekday. Then, at the place of the weekday, beginning with one, the solar weekday is to be determined.
+
+In the lunar day, the daṇḍas and so forth are to be counted as elapsed from sunrise. For each day, to find how much of the lunar mansion the sun has traversed, set down in two places the lunar days counted from the bright fortnight. Multiply one by four daṇḍas. Multiply the other by twenty or twenty-two palas according to the karaṇa method, or by twenty-six palas according to the siddhānta method. Divide by sixty and place the quotient above. Divide the daṇḍas above by sixty as well: the quotient goes into the lunar mansions, and the remainder is placed among the daṇḍas of the mansion. The palas are placed below the daṇḍas of the mansion.
+
+Set down the lunar mansions, the total of their daṇḍas, and the palas in two places. From one of them, to obtain the ravika, subtract six lunar mansions together with three quarters. When Aries, the daṇḍas, and the rest have been subtracted, the one immediately following becomes the sign that has arisen. It is also said:
+
+Aries, Gemini, Cancer; the Moon, Venus, and the Sun; Leo, Virgo, and Libra;
+Mars, Jupiter, Rāhu; Scorpio; at the beginning and end of Sagittarius, Mercury, Saturn, and Ketu.
+
+As for "at the beginning and end," the first part of Sagittarius belongs to Saturn, and the end belongs to Ketu.
+
+Here, if the total of the debt is the larger and the total of the elapsed is the smaller, then add the circle of the lunar mansions, twenty-seven, at the place of the mansions, and subtract. If what remains after the subtraction amounts to half a circle, then discard that half circle and understand it to be in reverse order. If it is less than half a circle, it is in direct order.
+
+Multiply the lunar mansions by sixty, add the daṇḍas below, and divide by element, fire, and moon, that is, by one hundred and thirty-five. The quotient makes known the sign being traversed; having found the sign being traversed, one should divide. Taste, pair, and moon, that is, one hundred and twenty-six, are the steps of the six signs for the slow operation: they become the six signs beginning with Cancer, counted from the sign that has arisen and so on. Steps of this kind apply to the slow operation of all the planets. Even when it is higher than element and so on, one should understand in every case that the planet stands at the first running step. At that point, proceed as will be explained, in the passage beginning, "Multiply the daṇḍas of the remainder of the division by it."
+
+In the slow operation of all the planets, direct order is to be understood as debt, and reverse order as wealth. Then, after the elapsed step, the second is the one to be traversed, and it is traversed. Multiply the daṇḍas of the remainder of the division by it and divide by element and so on. In the first half, sum the planet's elapsed steps according to the sign, together with the elapsed fraction thus obtained. In the latter half, discard the elapsed fraction obtained by the division, and sum the running steps not yet traversed, together with the other fraction. These sums are added to or subtracted from the planet's elapsed daṇḍas, according to whether they are wealth or debt. This is the sun's corrected ravi. At the place of the sun's lunar mansion, the mansions and so forth are what has been traversed, and the remainder is what is yet to be traversed. The same application also holds for the moon, which will be explained.
+
+Now I shall state the sun's uncorrected ravika:
+
+For the sun: time, taste, nāga, ten, Hara (Śiva), Rudra, the directions, nāga, and six,
+fire and sky; at the ends of the northern and southern courses, wealth and debt are to be made.
+For the six months, by the division into fortnights, by the division of the transits of the months through which the day-maker moves.
+
+Accordingly, here one subtracts beginning with Cancer and so on: in the first fortnight, time; in the second fortnight of Cancer, taste. Likewise, in Sagittarius, fire and sky at the end of the course. In the same way, for Capricorn and the rest, one adds.
+
+To find how much of the lunar mansion the moon has traversed, add the lunar days counted from the bright fortnight at the place of the lunar mansions of the sun's elapsed position. After that, in another place, multiply those lunar days by taste, combine them with the planet's elapsed daṇḍas and so forth, and, at the place of the sun's elapsed daṇḍas, apply what is called debt, that is, subtraction. From this comes the moon's elapsed position. The sun's elapsed position and the moon's elapsed position are then combined.
+
+Multiply the lunar days counted from the bright fortnight by two, discard one, and divide by seven as far as possible; the remainder becomes the karaṇa. The elapsed portion of the karaṇa is the elapsed portion of the lunar day itself.
+
+Here the general method is this. In the place of the breaths, no more than six breaths remain; the quotient from dividing by time is placed among the palas. These too do not remain beyond sixty; the quotient from dividing by sixty is placed among the daṇḍas. The daṇḍas likewise are placed into the weekday or the lunar mansion. When the weekdays reach seven, they are cleared away. When the lunar mansions reach twenty-seven, they do not remain. The yogas are the same. Thus a lunar mansion, a weekday, a yoga, and a single day each have sixty daṇḍas.
+
+Among these, the weekdays are the seven beginning with Sunday. The lunar days are the fifteen beginning with the first. The lunar mansions are Aśvinī, Bharaṇī, Kṛttikā, Rohiṇī, Mṛgaśiras, Ārdrā, Punarvasu, Puṣya, Āśleṣā, Maghā, Pūrvaphalgunī, Uttaraphalgunī, Hasta, Citrā, Svātī, Viśākhā, Anurādhā, Jyeṣṭhā, Mūla, Pūrvāṣāḍhā, Uttarāṣāḍhā, Śravaṇa, Dhaniṣṭhā, Śatabhiṣaj, Pūrvabhādrapadā, Uttarabhādrapadā, and Revatī: twenty-seven. Likewise the yogas are Viṣkambha, Prīti, Āyuṣmat, Saubhāgya, Śobhana, Atigaṇḍa, Sukarman, Dhṛti, Śūla, Gaṇḍa, Vṛddhi, Dhruva, Vyāghāta, Harṣaṇa, Vajra, Siddhi, Vyatīpāta, Varīyas, Parigha, Śiva, Siddha, Sādhya, Śubha, Śukla, Brahman, Indra, and Vaidhṛti: twenty-seven. The karaṇas are bavaṃ, balavaṃ, kaulavaṃ, taitilo, garajaṃ, paṇijaṃ, and biṣṭi: seven. Likewise, together with śakuni, catuṣpado, nāga, and kistughāṇa, they are eleven.
+
+Among these, beginning from the second half of the first lunar day of the bright fortnight, each one occupies four watches. Revolving again and again in the order of their numbering, the seven occupy the time up to the first half of the fourteenth of the dark fortnight. From its second half up to the first half of the first lunar day of the bright fortnight, the time belongs to the other four. The duration of a lunar day should be understood as divided equally into two parts, set out as a first half and a second half.
+
+Weekday, lunar day, lunar mansion, yoga and karaṇa: this is the sequence of the five limbs.
+
+Aśvinī, Bharaṇī, and one quarter of Kṛttikā make Aries. Likewise the twelve, each made of nine quarters, are Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius and Pisces. These houses should be understood as Vaiśākha and the rest.
+
+Mars, Venus, Mercury, the Moon and the Sun,
+Mercury, Venus and Mars, Jupiter,
+Saturn, Saturn and Jupiter, in this order,
+are rightly held to be the lords of these houses.
+
+Take the corrected years of the dominion of the barbarians (mlecchas), add eight, and multiply by four hundred. From this subtract the corrected years with eight added, as before. Divide by three hundred and seventeen, and add two to the quotient: this becomes the weekday. Multiply the remainder of the division by sixty to make nāḍīs, divide by three hundred and seventeen, and keep the quotient; the remainder of that division should be set aside. Add thirty to the nāḍīs obtained, divide by sixty, and add the quotient to the weekday to which two was added. The remainder of the division is the indication of the nāḍīs of the weekday, placed below. The weekday, in turn, is divided by seven, and the remainder, placed above, becomes the constant of the weekday until the year has passed.
+
+Here, when the sun leaves Pisces and goes into Aries, the twelve values to be added, for Aries and the rest in order, are:
+One, seven, five, four, three, five, one, seven, one: these are for the third.
+Four, three, five, one, two, two, two, four, two: these are for the sixth.
+Six, one, five, one, seven, two, three, six, one, four, seven, three.
+Six, four, zero, zero, two, five, and the quarters: these are the sun in the house of Pisces.
+
+The purpose of these is as follows. These are twelve tables. In each, the weekday is to be given first. The second, fifty-seven and so forth, become the constants of the nāḍīs. This is the transit of the karaṇa, and it should be understood as the weekday and its duration.
+
+Now, for the purpose of the motion of Mars and the other planets through the lunar mansions, the count of days is stated. Multiply the corrected months by thirty to obtain the sum of days, add the lunar days mentioned, counted from the bright fortnight and so on, and set the result in three places. Divide the lower sum by seven hundred and seven, and give the quotient to the middle one. Then divide the middle one by sixty-four, and subtract the quotient from the upper sum: this is the unmanifest count of days. Set it in two places and divide one by the seven weekdays. If it does not come out as the weekday of that day, then add one or more to the first sum, or subtract, until it comes out as the weekday; it then becomes the manifest count of days.
+
+In order to correct Mars, add one hundred and sixty-seven to the manifest count of days, and divide by the day cycle of Mars, six hundred and eighty-seven. The quotient is the completed revolutions through the houses, and it is to be set aside. The same is done for the others. Multiply the remainder by the number of lunar mansions and divide by the planet's own day cycle. The quotient becomes the lunar mansion, placed above. Multiply its remainder by sixty and divide by the planet's own day cycle. The quotient is the nāḍīs, placed below. The palas and so on are found as before.
+
+Set these mansions and the rest in two places, and from one subtract nine mansions and a half. Then one should understand the third set, those beginning "by day, Aries and the staff." In particular, here, twenty-five and seven, eighteen, and the sevens are the quarters of the slow motion. The words "add to or subtract from the mansions and so on of the other" refer to the correction of Mars by the slow motion.
+
+For the fast motion as well, set in two places the positions of Mars, Jupiter and Saturn fully corrected by the slow motion. One of them is to be subtracted from the sun's position combined with the lunar days that has not been corrected by the sun's procedure, that is, on which operations such as removing six mansions and three quarters have not been carried out. Then the passage stated from "if a debt" up to "only in order" should be understood. Here, in the fast motion, going in order, the wealth is added, and going out of order, the debt is subtracted. After the correction, the remainder left once all that can be removed has been removed determines the planet's quarter. Having found the quarter obtained, set it aside.
+
+Multiply the remaining nāḍīs by that same quarter and divide by sixty. In the first half, the quotient, together with the portion of that quarter, sums the quarters, according to the motion through the houses and the planet's progress. In the second half, the quotient, with the portion of that quarter removed, together with the portion of the next quarter, makes the parts not yet traversed. These are to be added to or subtracted from the planet's position corrected by the other, slow motion.
+
+Here the quarters are fourteen:
+
+Twenty-four, three, two, three, one, two,
+eighteen, fifteen, eleven, three, and from the root,
+eleven, eight and three, zero, eight,
+and after that fifty-three: these are those of Mars.
+
+"Root" means a line drawn straight down from the center.
+
+Ten, ten, nine, eight, six, six,
+two, one, root, three, six,
+nine, eleven, sixteen, seven:
+these are the fast-motion quarters of Jupiter.
+
+Six, five, five, four, two, two, zero, and from the root two, two, one, six, eight and three: these are the quarters of Saturn. This is a half verse.
+
+In the same way, set the sun corrected by the slow motion in two places, and with one of them correct the motion of Mercury or the motion of Venus.
+
+From the passage beginning "Then, having corrected" up to the conclusion of knowing the untraversed positions, one should first do what was taught for Mars, and then add to or subtract from the other slow sun. In this way that same result becomes the position of Mercury and the position of Venus.
+
+King, king, then lunar day;
+man and limb, the Peaceful One, mountain;
+five, sky, and from the root, ocean;
+Īśvara, twenty, twenty-eight,
+thirty-four: these are Mercury's.
+In three, that same; two, Jina;
+in two, two, eye, fault, lunar day, eight;
+from the root, six, sky and fire;
+hole, hole, quality, mountain:
+these are the quarters of Venus's fast motion.
+
+This concerns the correction of the fast action for the slow one and the others. In the slow action, to correct Mercury, one multiplies the clear sum of days by a hundred and subtracts fire, sun and mountain. From the passage beginning "what is obtained by dividing by Mercury's cycle of days, mountain, hole, mountain and nāga," up to "and palas and so on," one should proceed as for Mars. These lunar mansions (nakṣatras) and the rest are called "motion" for the purpose of the fast action. Therefore, for that purpose, they are placed in a separate position. One should set the solar position to which the ravika has not been applied in two positions, and from one solar position subtract sixteen and a half lunar mansions. Then, having carried it through from the passage that names the sun, beginning "Aries," up to the conclusion known from the rule of credit and debt, one should add to or subtract from the other solar position. This is the correction of Mercury's slow action. Here, the solar position, corrected by the slow action in the other place, has become the nature of Mercury; for the purpose of the fast action it is called the slow sun. Ten, mountain and the Crested One are the quarters of the slow action.
+
+To correct Jupiter, from the clear sum of days one subtracts sky, space, taste and eye. From the passage beginning "what is obtained by dividing by Jupiter's cycle of days, teeth, fire and ocean," one should proceed as for the son of the earth, Mars. The difference here is this: one subtracts twelve lunar mansions, and the quarters are the Seizer, nine and the Crested One.
+
+To correct Venus, one multiplies the clear sum of days by ten and subtracts eighty-four. From the passage beginning "what is obtained by dividing by Venus's cycle of days, mountain, Jina and eye," one should do everything as for Mercury. The difference is this: one subtracts six lunar mansions, and the quarters are arrow, pair and the Hare-Bearer.
+
+To correct Saturn, from the clear sum of days one subtracts sky, eye, eight and Veda. From the passage beginning "what is obtained by dividing by the cycle of days of the son of the sun, Saturn, six, taste, mountain, space and one," one should proceed as for Mars. The difference is that one subtracts eighteen lunar mansions, and the quarters are twenty-two, lunar day and season. This is the complete correction of the slow action of Mercury and the others.
+
+However, since the position of a planet corrected by the slow action is then fully corrected by the fast action, it is the position of one and the same planet that becomes corrected by the two actions. The position of the planet corrected by the slow action is not something separate, nor is the full correction by the fast action something separate. So say those versed in the treatises of the stars. Those whose positions are fully corrected by both actions are only Mars, Mercury, Jupiter, Venus and Saturn. The sun is corrected by the slow action alone, and the moon by the fast action alone. So they say.
+
+For the position of Rāhu among the lunar mansions, one adds eye and sun to the corrected month, and multiplies by two to obtain the sum of half-months. To eclipse the moon at full moon one adds one half-month, and to eclipse the sun at new moon one adds two half-months. Then one should discard what is obtained by dividing by Rāhu's cycle of half-months, sky, season and ocean. The half-months remaining from the division are multiplied by twenty-seven for the lunar mansions, and what is obtained by dividing by sky and so on becomes lunar mansions. The remainder is multiplied by sixty, and what is obtained by dividing by sky and so on is nāḍīs. From its remainder, in the same way, come palas. Its remainder is multiplied by six, and what is obtained by dividing by sky and so on is breaths. Subtracting these lunar mansions and the rest from twenty-seven lunar mansions gives the position of Rāhu's head. Adding thirteen and a half lunar mansions to that same head position gives the position of the tail: two lunar mansions and eleven nāḍīs, so that in six months it becomes twelve lunar mansions and six nāḍīs, and subtracting thirteen from that, it becomes fifty-three.
+
+This applies to the solar position: when the sun is eclipsed, it applies to the new-moon position after the ravika has been added or subtracted. Then one subtracts forty-five nāḍīs from Rāhu's position and corrects the remainder with the position of the lunar mansion. If the head or the tail and the lunar mansion become equal, then and only then does the planet eclipse, and not otherwise. Alternatively, one should correct the position of Rāhu's head or the position of its tail with the new-moon solar position established in the way stated before. For a lunar eclipse, one should correct the position of Rāhu's head with the full-moon position of the moon. The eclipse occurs only when the lunar mansion is equal with the head or the tail, and not otherwise.
+
+Here too, at the end of the new moon or the end of the full moon, at the juncture of the lunar period, the disc of the sun or moon enters the disc of Rāhu. The word "disc" here means sixty nāḍīs, the position of one lunar mansion. That should also be understood as made up of twelve houses and sixteen parts. If the positions of these two lie wholly within Rāhu's position, then the whole, up to the full sixty nāḍīs, is eclipsed. If the position is half within, half is eclipsed. A part consists of four nāḍīs; when it has entered Rāhu's position, it should be understood to travel together with the planet as far as a quarter. Whenever the eclipse occurs in the position of Rāhu's head, it begins from the eastern side; in the position of the tail, from the western side. The other circuits of the parts in the directions and intermediate directions should be learned elsewhere. So says the Ṭīkā and other works. These eclipses, moreover, occur only at intervals of six months.
+
+In the ultimate sense, it is the moon itself that is seized by Rāhu, whose nature is darkness, because of its cool rays. It is not the sun. At the end of the new moon the moon too has entered the sun, and so to say "the sun is seized" is a conventional way of speaking. This is the purification of Rāhu.
+
+Ketu, having entered the solar disc, enjoys each day four daṇḍas and twenty-six palas, which is the sun's portion. Exceeding that by two and a half palas, it moves faster: in direct order it proceeds from the front, and when it moves retrograde, out of order, it proceeds from behind. Having remained thus for three years, it emerges. After it has emerged, it rises each day by two daṇḍas, and a daṇḍa here consists of fifty-six palas with two quarters. Because it emerges from the avadhūtī, this belongs to Ketu. For one month it appears like a star, without smoke. Then for half a month its long tail of smoke is clearly visible. Likewise, at the end of one and a half months, it again becomes invisible in the solar disc in the same way for three years. Its first rising should be known by examining what is well known. If one knows a single such rising, one comes to know immeasurable time. This is the purification of Ketu.
+
+Here are the common sequences. In the computation of fast motion, when a planet rising from the solar disc proceeds in direct order, then of the half of the fourteen daṇḍa-quarters, while it enjoys the first half it is said to move fast. Enjoying the second half is slow motion. After that, having left half the wheel, it is not in the order of the planets: the first half is retrograde motion, and in the second half it is called emerging motion. This is because it abandons the wheel of the asterisms of the houses.
+
+Here, in direct order, in the first half wealth increases, and the planets also face toward the east. In the second half wealth is exhausted, and they face toward the south. Out of order, in the first half debt increases, and they face toward the west. In the second half debt declines, and they face toward the north. These facing in other directions are due to death omens and the like. By nature, Rāhu faces west and circles Mount Meru clockwise, while the other planets face east. There, because it is obscured by the sun's rays, it is setting in the sun; it is not that the planet is altogether nonexistent. It is said that it rises again in just the same way.
+
+Here in the land of the Āryas, owing to the increase and decrease of the portions of the sun and moon, the day of sixty daṇḍas is divided by ten, and by the daṇḍas so obtained the day increases while the night decreases. This takes six months, while the sun travels north seventy-five thousand yojanas, from the boundary of the southern ring of fire to the boundary of the ring of the Great Snowy Mountain. Likewise, when it travels south from the boundary of the ring of the Great Snowy Mountain to the boundary of the southern ring of fire, the night increases and the day decreases. When this happens, one should know that each day and night increases or decreases by two palas.
+
+Likewise for the lands of Tibet, Khotan, China and the rest, up to the edge of the land of Shambhala, it is by the daṇḍas obtained by dividing by nine, eight and seven; and in the Kailāsa sector by a share of six, applied to day and night as appropriate. North of the Kailāsa sector, up to the Snowy Mountain, each day and night increases or decreases by three palas plus four breaths.
+
+Outside the Snowy Mountain, in the eight directions and intermediate directions, in the form of a ring, the houses of the asterisms lie in a single circle. In its middle is the equal line. On its two sides is the shape of a bow. Here too, like the post in the middle of a threshing floor, and like the oxen circling it, on the northern line are the asterisms from Aśvinī up to half of Citrā, and in the south from half of Citrā to the end of Revatī. For these alone, one house is two asterisms and a quarter. Thus the twelve houses are set out. The planet abiding in one is its enjoyer.
+
+When the sun travels north, the northern edge of this circle reaches the beginning of the northern ring of fire, and its southern edge touches the southern edge of the Snowy Mountain. When it travels south, the southern edge reaches the beginning of the southern ring of fire, and the northern edge touches the northern edge of the Cool Mountain. These asterisms and the rest, too, because they circle Mount Meru, take on a circular form through the revolution of their movement. The measure of the circle is, in the south, from the ring of fire to the Great Snowy Mountain: seventy-five thousand yojanas. What is obtained by dividing that by the one hundred eighty-two and a half days of the wheel is the portion of direction the sun leaves behind each day. In this way one should understand that the sun shifts straight across twelve segments. This is the method of the karaṇa.
+
+However, by such a karaṇa method the sun is never correct at all times, and:
+
+With this incorrect solar position,
+Though Mars and the rest are corrected,
+Here they will surely not be correct,
+Like a tree whose root is damaged.
+
+Therefore I shall explain the method of the siddhānta. Its steps are these. On level ground, erect in the middle of a circle one cubit in size a wooden stick one span high. In the morning, as its shadow gradually shrinks from outside the line, at the moment it enters the middle of the circle's edge line, mark that spot with a crow's-foot sign; that is the west. In the afternoon, as the shadow gradually lengthens from the center of the circle, make a mark as before, at the moment it enters, and so forth; that is the east. Then, holding a string on one mark, draw a circle by swinging it around in front of the other mark; and holding the string on the other mark, do the same, so that a fish shape is formed. In the middle of these two circles, the middle of the mouth of the fish shape is the south, and the middle of the tail is the north. Having thus determined the directions, the two circles should be erased.
+
+One should make the observation at midday, beginning from the tenth day before the day of the northward course. First, the day on which the shadow enters the circle from the middle of the line on the circle's northern edge is the very day of the transit into the northward course. It is fixed by that day's weekday, its lunar day, its yoga, and its karaṇa.
+
+For that day, nine is placed for the signs, following the order of the nine months that begin from the passage of Pisces. Twenty is placed for the lunar mansions, and fifteen for the daṇḍas. This is called the root dhruvaka. To that dhruvaka one adds four daṇḍas and twenty-six palas each day, and so corrects the quarters of the sun. One should subtract six lunar mansions together with the three quarters mentioned earlier. This and the rest make up the set of computations. As the Root Tantra says:
+
+Beginning from the start of the course, day by day,
+add until the course turns once again;
+by the procedure of operations that was taught,
+correct the quarters of the sun.
+
+The results of the weekdays, lunar days, lunar mansions, yogas, karaṇas, signs, sign-lords, transits, and these planets are easy to understand from other sources, so they are not explained here.
+
+Though these vast matters of planets and stars are set forth, their results are not explained here in this Introduction to the Kālacakra Tantra,
+so that those of good understanding may grasp the connection of the words easily and without hindrance; therefore it is fitting that the excellent be patient with this.
+
+By the virtue that has dawned from this,
+which broadens the ground for thoroughly analyzing
+the heart of the work Abhaya composed,
+may beings of the three realms gain the fruit of the Victor's perfection.
+
+The Introduction to the Glorious Kālacakra, composed by the master and great scholar Abhayākaragupta, is complete. It was translated by that same great paṇḍita and the Tibetan translator Śrī Dharmakīrti. Later, in the presence of the great paṇḍita of the land of Magadha, the learned, disciplined, and accomplished Rāhulaśrībhadra, it was corrected and finalized by Chak Lotsāwa, the Śākya monk whose name ends in Pal.
+
+This concludes the translation. The following are translator's notes.
+
+This is a technical calendrical text that expresses numbers in Indian word-numerals (moon = 1, eye or hand = 2, fire or "the crested one" = 3, Veda or ocean = 4, element or arrow = 5, time = 6, wealth = 8, hole = 9, directions = 10, Rudra or Īśvara = 11, sun = 12, lunar day = 15, Victor = 24), read from the lowest digit up. Values that are certain are given in figures. In the versified table of the lunar equation, the words "axe", "hole", "wealth", "Victor" and "ocean" have been left as literal word-numerals because the structure of the table cannot be reconstructed with confidence. The standard values given above for "ocean", "hole", "wealth" and "Victor" are offered tentatively. "The crested one" in "hand and the crested one" is read as fire, which gives thirty-two and matches the per-month increment of thirty-two daṇḍas stated later. In two places the text writes "subtract" where the context clearly calls for "write" (setting sums down one below another); I have translated "write". "Daṇḍa" renders the Tibetan word for "stick", the sixtieth part of a day. "Ghaṭikā" renders the Tibetan "water-measure", a synonym of daṇḍa. In the final sentence, "beginning with one, the solar weekday" may mean that weekday numbers one and onward correspond to Sunday and onward.  Number words such as element, fire, moon, taste, nāga, Hara, Rudra, directions and sky are standard numerical code words. Their values are given only where the text's own arithmetic makes them clear: 135, 126, and "time" as six. The phrase "the palas are placed below" reads དབྲི ("subtract") as བྲི ("write, place"), which the arithmetic requires. ལུག་དང་དབྱུག་པ is obscure; དབྱུག་པ is taken as the daṇḍa units. ངལ་བའི་ལས is taken as the "slow" (manda) operation, matching བུལ་བའི་ལས in the next sentence. ནག་པ was earlier rendered Caitra as a month name; here it is the lunar mansion Citrā. འཕྲོག་བྱེད is rendered "Hara," its standard Sanskrit form, used here as a number word. ཞི་བ in the yoga list is the yoga Śiva. The phrase འཁོར་ལོ་ཕྱེད་མདོར་ན is taken as "less than half a circle."  This passage is a Kālacakra astronomical computation. The text writes most numbers in the Indian word-numeral system, for example "moon" for one, "mountain" for seven, "Veda" for four, "eye" for two, "sky" for zero, "Jina" for twenty-four, "Rudra" for eleven and "king" for sixteen. These have been rendered as plain numbers, in the order the text gives them, without combining them into larger figures except where the text clearly intends one number, such as 707, 317 and 167.
+
+Mars's day cycle is written with a syllable that makes no sense as a number word in that position. Reading "mountain" (seven) instead gives seven, eight, six, that is 687, the Kālacakra period of Mars, and this reading has been followed. In the Mars verse, "river" has likewise been read as "nāga" (eight).
+
+"Divide" renders a garbled spelling of the verb for division. The phrase identifying the houses with "Vaiśākha and the rest" is somewhat uncertain. The Tibetan sa ga is taken here as the month name Vaiśākha; elsewhere, as a lunar mansion, the same word is Viśākhā. The meaning of "the transit of the karaṇa" is tentative. "The indication of the nāḍīs" renders bstan pa, which may be a scribal error for brtan pa, "constant." "Set it aside" for the found quarter reads phyi bar bya as phyi mar bya, the same expression used for the revolutions of Mars; it could also mean "wipe it off," that is, remove it from the working.  The verse and much of the prose state numbers by symbolic code words (bhūtasaṃkhyā), such as king (16), lunar day (15), limb (6), mountain (7), sky (0), ocean (4), Īśvara (11), Jina (24), eye (2), fire (3), hole (9), quality (3), nāga (8), teeth (32), taste (6), arrow (5), Hare-Bearer (the moon, 1), the Crested One (fire, 3), Veda (4), season (6). These are translated as words, as the text gives them. "The Seizer" and "the Peaceful One" are also number words whose exact values are not certain. "Position" renders the astronomical sense of the Tibetan for "enjoyment" (bhukti). "Action" refers to the slow and fast corrections (mandakarman, śīghrakarman). In the final step of the Rāhu computation, the Tibetan has "nāḍī" a second time where the sequence nāḍī, pala, breath requires "breaths". This is translated as "breaths," taking the word as a copyist's slip. "The solar position to which the ravika has not been applied" interprets the Tibetan "sun-maker," taken here as the ravika correction mentioned elsewhere in the text. The clause about "two lunar mansions and eleven nāḍīs" and its six-month total is obscure in the Tibetan; it is rendered as it stands. The words "at intervals of six months" interpret the Tibetan "only in six months."  "Wealth" and "debt" render the Indian astronomical terms dhana and ṛṇa, meaning the additive and subtractive quantities of an equation. "The computation of fast motion" renders myur ba'i las, taken as the śīghra correction (śīghrakarman). In "is said to move fast" the Tibetan reads byung bar ("arising"); since it is paired with "slow motion," myur bar ("fast") is taken to be intended. "Southern ring of fire" translates lo me'i khor yug, read as lho me'i, as the later parallel "the southern ring of fire" shows. The asterism written dbyu gu ("staff") is identified as Aśvinī. Nag pa is rendered Citrā, the asterism, rather than the month Caitra: the twenty-seven asterisms are split at the midpoint of Citrā, the fourteenth, so the northern half runs from Aśvinī to mid-Citrā. The phrase thod lo kor, rendered "by swinging it around," is uncertain.  The phrase rendered "following the order of the nine months that begin from the passage of Pisces" is obscure in the Tibetan, and the syllable "ga" within it is unclear. The sense is that the sun's position at the winter solstice is given as nine signs, twenty lunar mansions and fifteen daṇḍas. "Shadow" is supplied from context: the observation uses a gnomon's shadow and a drawn circle. The translator's name is given in the colophon only as "the one whose name ends in Pal." This is Chak Lotsāwa Chöjé Pal.
+
+The following is a note about this translation.
+
+This is an AI-generated translation from the AI Stupa project. It was produced by a careful, doctrine-aware process aiming at a high degree of accuracy, but it has not been reviewed by a human translator and may contain errors. It is offered as a provisional translation for those texts of the Tibetan Buddhist canon that have not yet received an authoritative human translation. Where a published translation exists — above all from 84000: Translating the Words of the Buddha (84000.co) — that translation is definitive and should be preferred; please consult it instead. These translations are released into the public domain (CC0) in the spirit of spreading the Dharma to all corners of the earth.
+
+Just as the Bodhi tree now standing at Bodh Gayā neither is nor is not the same tree beneath which the Buddha attained awakening, so too this stupa is intended as the next generation of stupa — dependently arising according to the conditions of its environment, and ceaselessly proclaiming the Dharma for the benefit of all sentient beings.
+
+May whoever encounters these words derive great benefit.

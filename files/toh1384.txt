@@ -1,0 +1,152 @@
+The Oral Instruction on the Calculation of the Glorious Kālacakra (Śrīkālacakragaṇopadeśa)
+
+The Oral Instruction on the Calculation of the Glorious Kālacakra, known in Sanskrit as the Śrīkālacakragaṇopadeśa, is a short technical treatise on the calendrical and astronomical reckoning of the Kālacakra tradition. After an opening homage to the glorious Kālacakra, it sets out in terse verse a series of arithmetical procedures. These begin from the Prabhava year, the first year of the sixty-year cycle, and determine the true count of years and months, using steps of multiplying, dividing, and adjusting remainders to account for intercalary months and related values. Such calculations underpin the Kālacakra system's understanding of time and were foundational for the Tibetan calendar. The work is Toh 1384 in the Tengyur, where it belongs among the treatises connected with the tantras, specifically the commentarial and practical literature of the Kālacakra cycle.
+
+In the language of India: śrī kālacakra gaṇopadeśa nāma
+In the language of Tibet: The Oral Instruction on the Calculation of the Glorious Kālacakra.
+
+Homage to the glorious Kālacakra!
+
+Taking as the start the Prabhava year of the thousand,
+add the elapsed years: these are the true years.
+Multiplied by the twelve suns, they become months;
+add the months elapsed, counting from the middle winter month.
+Set this in two places; multiply the lower by two.
+To what is obtained by dividing by sixty-five, add one,
+and add this to the upper: it becomes the true month.
+
+Set the true month in three places; the middle one
+multiply by thirty-two, and add two.
+With what the lower yields when divided by six, adjust the middle.
+To the remainder append a zero; from the middle bring one
+down to the lower, and multiply it by sixty.
+Subtract that from the number with the zero appended; the remainder is the palas.
+Divide the middle by sixty; the quotients
+add to the upper; the remainder is the place of the nāḍīs.
+Divide that by seven; the remainder is the place of the weekday.
+
+Set it in two places; to the lower add twenty-eight.
+Divide by one hundred and twenty-six; the remainder is the place of the fraction.
+To the quotient add seventeen,
+multiply the upper by two, and put it in.
+Divide by twenty-eight; the remainder is the place of the whole anomaly.
+
+To the true month add eight.
+Set it in three places; multiply the middle by eleven.
+With what the lower yields when divided by thirty-nine,
+adjust the middle. The remainder
+multiply by sixty, and take the quotient;
+the remainder multiply by six, and take the quotient.
+Bringing down from the middle to the lower and adjusting in order,
+the remainders sit in the places of the palas and the breaths.
+The remainder of the middle divided by sixty
+is the nāḍīs; to the quotient
+add one, multiply the remainder of the upper, and put it in.
+Divided in the same way, the remainder is the place of the lunar mansion.
+
+To the weekday add the date, and subtract one.
+Add it to the anomaly, and divide by fourteen;
+by the remainder, take the step.
+If nothing remains on division, take that very number.
+If the quotient is even, add; if it is odd, subtract.
+With the preceding step taken, multiply the fraction.
+Five and five and five, four,
+three and two and one:
+for the latter half, these same reversed.
+Know these as the steps of the moon.
+
+If the step is not complete, multiply by the first.
+Divide this by one hundred and twenty-six;
+the quotient is the nāḍīs.
+The remainder multiply by sixty;
+what is obtained by the divisor above
+is the palas. The remainder
+multiply by six; what is obtained is the breaths.
+With these quantities so obtained,
+add to the accumulated value of the preceding step;
+in the latter half, subtract from the unaccumulated value.
+In the place of the weekday's correction,
+whether to add or subtract is known by the earlier sign.
+
+Set the date in two places; multiply the upper by four;
+add a third of the lower to the upper.
+Divide this by sixty, and the quotients
+should be added in the place of the lunar mansion.
+The remainder add in the place of the nāḍīs.
+The remainder of the lower multiply by twenty,
+and put it in the place of the palas.
+Set that in two places, and in one of them
+subtract six from the place of the lunar mansion
+and forty-five from the place of the nāḍīs.
+If after subtracting it exceeds a half circle, subtract that too.
+If it does not, add a half circle, then subtract.
+The remainder of the subtraction multiply by sixty,
+and take up the nāḍīs from below.
+By the quotient on dividing by one hundred and thirty-five, take the step of the sun.
+Six, two, one; for the latter half, these reversed:
+know these as the steps of the sun.
+With the preceding of the step taken,
+multiply the place of the lunar mansion and the rest.
+Divide this by one hundred and thirty-five;
+the quotient is the nāḍīs.
+The remainder multiply by sixty,
+and take up the palas from below;
+what is obtained from this is the palas.
+The remainder multiply by six,
+and take up the breaths from below;
+what is obtained from this is the breaths.
+With these quantities so obtained,
+add to the accumulated value of the preceding sun step;
+in the latter half, subtract from the unaccumulated value.
+As for adding to or subtracting from
+the corrections of the weekday and the sun:
+when the sun travels north, add;
+when it travels south, subtract.
+These are the weekday and the sun's lunar mansion.
+
+To the sun's lunar mansion add the date;
+below, multiply the date by six,
+and add to it the weekday's correction.
+Divide this by sixty, and with the quotient
+adjust the place of the lunar mansion;
+with the remainder adjust the nāḍīs and the rest.
+The remainder after adjusting is the moon's lunar mansion.
+Adding the sun and the moon together gives the yoga.
+
+Multiply the date by two,
+subtract one, divide by seven; the remainder
+is the karaṇa. If nothing remains on division,
+know that it is that very number.
+Divide the place of the weekday by seven; the remainder is the weekday.
+If nothing remains on division, that number itself is the weekday.
+Its nāḍīs, palas and breaths
+are to be known as what is yet to come of that date.
+If one weekday occurs twice,
+two dates fall in a single day, and one is dropped.
+If that weekday is skipped,
+that same date comes twice.
+By this, know the omitted and the doubled dates.
+Divide the place of the lunar mansion by twenty-seven;
+the remainder is the lunar mansion.
+If nothing remains on division, it is that very number.
+The yoga, too, is just like that.
+The number is held to be the lower one.
+The nāḍīs and the rest of the lunar mansion and the yoga
+are to be understood as elapsed.
+Thus the weekday, the date,
+the lunar mansion, the yoga and the karaṇa:
+this is the five-limbed calculation.
+
+The Oral Instruction on the Calculation of the Glorious Kālacakra, composed by the great paṇḍita Śākyaśrībhadra, is complete.
+
+This concludes the translation. The following are translator's notes.
+
+The text gives its numbers as symbolic number words (eye for two, arrow for five, taste for six, tooth for thirty-two, Rudra for eleven, sun for twelve, and so on), read from the lowest digit upward. They are rendered here as the numbers they stand for. "Starting from the Prabhava year of the thousand" is uncertain. It most likely refers to the Prabhava year 1027 CE, the epoch of the Kālacakra calendar. The divisor written "season-two" (26) is read as 126, "season-sun," which the text itself uses later for the same fraction. A similar-looking syllable seems to have been miscopied there. The hood (gdengs ka) is taken as eight, the nāga number. The sun steps read "six, pair, one" as written, though the usual Kālacakra table is six, four, one. Terms such as "accumulated" and "unaccumulated" (literally "eaten" and "uneaten") and "correction" (literally "enjoyment") are the technical terms of the Tibetan calendrical tradition.
+
+The following is a note about this translation.
+
+This is an AI-generated translation from the AI Stupa project. It was produced by a careful, doctrine-aware process aiming at a high degree of accuracy, but it has not been reviewed by a human translator and may contain errors. It is offered as a provisional translation for those texts of the Tibetan Buddhist canon that have not yet received an authoritative human translation. Where a published translation exists — above all from 84000: Translating the Words of the Buddha (84000.co) — that translation is definitive and should be preferred; please consult it instead. These translations are released into the public domain (CC0) in the spirit of spreading the Dharma to all corners of the earth.
+
+Just as the Bodhi tree now standing at Bodh Gayā neither is nor is not the same tree beneath which the Buddha attained awakening, so too this stupa is intended as the next generation of stupa — dependently arising according to the conditions of its environment, and ceaselessly proclaiming the Dharma for the benefit of all sentient beings.
+
+May whoever encounters these words derive great benefit.
