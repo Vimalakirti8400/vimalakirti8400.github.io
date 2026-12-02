@@ -1,0 +1,324 @@
+The Instruction on Calculating Each of the Five Planets (Pañcagrahapratigaṇopadeśa)
+
+The Instruction on Calculating Each of the Five Planets, known in Sanskrit as Pañcagrahapratigaṇopadeśa and in Tibetan as Gza' lnga so so'i rtsis kyi man ngag, is a short verse manual of astronomical computation belonging to the Kālacakra tradition. After paying homage to the glorious Kālacakra, it explains how to compute the "true day count," a running tally of days built from the month and lunar day and checked against the correct weekday, which serves as the common basis for all five planets. It then gives step-by-step procedures for finding the positions of the individual planets, beginning with Mars, through a series of additions, multiplications and divisions. The work is Toh 1386 in the Tengyur, where it is grouped among the treatises connected with the Kālacakra Tantra. It reflects how calendrical and planetary calculation became an integral part of that tantric system's teachings on time.
+
+In the language of India: pañcagrahapratigaṇopadeśanāma
+In the language of Tibet: The Instruction on Calculating Each of the Five Planets.
+
+Homage to the glorious Kālacakra.
+
+To the true month add eight, and multiply by thirty.
+Add the lunar days, and in the lowest of three positions
+Divide by seven hundred seven and put the quotient in the middle.
+To the upper and lower add two and thirty.
+With what the lower yields when divided by sixty-four,
+Subtract from the upper; the remainder
+Is divided by seven, and with that remainder
+See whether the weekday of that lunar day agrees.
+If it does not agree, by adding or removing
+One and so forth, make it agree.
+That is the true day count,
+Common to all five planets.
+
+For Mars, from the excellent true day count
+Subtract forty-six, and the remainder
+Divide by six hundred eighty-seven, discarding the quotient.
+Multiply the remainder left over by the lunar mansions;
+The quotients by six hundred eighty-seven
+Are the mansions, and the remainder
+Multiplied by sixty gives the quotient as nāḍīs;
+Know the palas and breaths in order.
+What is thus obtained
+Place in two positions, and in one,
+From the position of the mansions subtract nine,
+And from the position of the nāḍīs, thirty.
+If it cannot be subtracted, add half the mansions,
+And subtract those figures above.
+If, after those figures above
+Have been subtracted, it exceeds half the mansions,
+It is likewise simply to be subtracted.
+Multiply the remainder after subtraction by sixty,
+And take up the lower nāḍīs.
+Divide that by one hundred thirty-five,
+And with the quotient take the step.
+Twenty-five, eighteen, seven;
+For the latter half, the reverse of these:
+These are the slow steps of Mars.
+By the step just beyond those consumed,
+Multiply the remainder of the division.
+Divided by one hundred thirty-five, the quotient is nāḍīs;
+Know the palas and breaths in order.
+What is thus obtained
+Add to the earlier steps that are consumed;
+For the latter, subtract from those not consumed.
+In the one position, the earlier position of the mansions,
+Addition or subtraction is to be made.
+In the slow correction, if the mansions
+Were added or subtracted, one adds;
+If they were not added or subtracted, one subtracts.
+For the fast it is the reverse of this.
+This is general to the five planets.
+
+For the fast, place that same result in two positions;
+With one, correct the true sun.
+If that cannot be done, add half the mansions,
+And if it exceeds, know that it is to be subtracted.
+With the remainder thus corrected,
+Take the fast step.
+In the first, twenty-four;
+In the second, third and fourth, twenty-three;
+In the fifth and sixth, twenty-one;
+In the seventh, eighteen; in the eighth, fifteen;
+In the ninth, eleven; in the tenth, three.
+These are the former portion.
+Eleven and thirty-eight,
+Eighty and fifty-three:
+These are the fast steps of Mars.
+By the step just beyond those consumed,
+Multiply the nāḍīs of the sun.
+Divide that by sixty, and the quotients
+Are to be placed in the position of the nāḍīs;
+Know the palas and breaths in order.
+With what is thus obtained,
+Add to the earlier steps that are consumed;
+For the latter, subtract from those not consumed.
+Know the addition and subtraction from the earlier explanation.
+The true sun is corrected by Mars,
+And the fast calculation of Jupiter
+And of Saturn is likewise.
+
+For Mercury and Venus,
+In the work of the slow correction, the sun itself,
+Once corrected, serves as the slow step.
+For Mercury, on the excellent day count where it stands,
+Multiply by one hundred.
+Add the number told as sky, class, moon, lineage and sense,
+Divide by eight thousand seven hundred ninety-seven, and discard the quotient.
+Multiply the remainder after discarding by the mansions;
+The quotient divided by eight thousand seven hundred ninety-seven
+Is the mansions, and the remainder
+Multiplied by sixty gives the quotient as nāḍīs;
+Know the palas and breaths in order.
+The quantities thus obtained
+Set aside separately for the sake of the fast calculation.
+To make the slow calculation of Mercury,
+Place the half-corrected sun in two positions.
+In one, subtract sixteen mansions
+And thirty nāḍīs.
+If that cannot be done, add all the mansions or half,
+And subtract those figures above.
+After subtracting, if it exceeds half the circle, subtract it too.
+Multiply the remainder after subtraction by sixty,
+And take up the lower nāḍīs.
+With the quotient by one hundred thirty-five, take the step:
+Ten, seven, three; the latter half reversed.
+These are the slow steps of Mercury.
+With the step beyond the one taken, multiply the remainder;
+Divided by one hundred thirty-five, the quotient is nāḍīs;
+Know the palas and breaths in order.
+With the quantities thus obtained,
+Add to the earlier steps that are consumed;
+For the latter, subtract from those not consumed.
+In the one position of the half-corrected sun,
+Add or subtract just as for the slow correction of Mars.
+
+To make the fast calculation of Mercury,
+Place that same slow result in two positions.
+With one, correct what was found first.
+If that cannot be done, add the mansions,
+And if it exceeds, know that it is to be subtracted.
+With the corrected remainder take the fast step:
+Sixteen twice, fifteen,
+Fourteen, thirteen, eleven, seven,
+Five, and what is called zero:
+These are the former; the latter steps are
+Four, fourteen, twenty,
+Twenty-eight and thirty-four.
+These are the fast steps of Mercury.
+By the step just beyond the one taken,
+Multiply the lower nāḍīs.
+Divided by sixty, the quotient is nāḍīs;
+Know the palas and breaths in order.
+With what is thus obtained,
+Add to the earlier steps that are consumed;
+For the latter, subtract from those not consumed.
+In the one position of the earlier slow result,
+Add or subtract just as for the fast correction of Mars.
+
+For Jupiter, on the clarified day count,
+Add five hundred sixty-two.
+Divide by four thousand three hundred thirty-two, and discard the quotient.
+Multiply the remainder by the mansions;
+The quotient by four thousand three hundred thirty-two is the mansions.
+Multiplying by sixty, the quotient is nāḍīs;
+Know the palas and breaths in order.
+Place what is thus obtained in two positions;
+In one, subtract twelve mansions.
+If that cannot be done, add half the mansions,
+And if it exceeds, know that it is to be subtracted.
+Multiply the remainder after subtraction by sixty,
+And take up the lower nāḍīs.
+Divide that by one hundred thirty-five,
+And with the quotient take the step.
+Eleven, nine, three; the latter, the reverse of these.
+These are the slow steps of Jupiter.
+By the step just beyond the one taken, multiply the remainder of the mansions;
+Divided by one hundred thirty-five, the quotient is nāḍīs;
+Know the palas and breaths in order.
+With what is thus obtained,
+Add to the earlier steps that are consumed;
+For the latter, subtract from those not consumed.
+In the one position, add and subtract
+Just as for the slow correction of Mars.
+
+For the calculation of Jupiter's fast correction,
+Set down that same slow result in two positions.
+From one, subtract the true Sun.
+If this cannot be done, add the twenty-seven lunar mansions,
+And know that if there is an excess, it is to be discarded.
+With the remainder after discarding, take the fast step.
+Ten twice, nine and four,
+Six twice, two and one;
+For the latter, three and six,
+Nine and eleven, sixteen and seven.
+These are the fast steps of Jupiter.
+Multiply the nāḍīs by the preceding step that is consumed;
+Divide that by sixty, and the quotient is nāḍīs;
+Know the palas and breaths in order.
+With what is thus obtained,
+Add to the earlier steps that are consumed;
+For the latter, subtract from those not consumed.
+In the one position of the earlier slow result,
+Add and subtract just as for the fast correction of Mars.
+
+Multiply Venus's clear days by ten.
+One should subtract one thousand one hundred seventy-six.
+Divide by two thousand two hundred forty-seven, and discard the quotient.
+Multiply the remainder by the twenty-seven mansions;
+What is obtained by the divisor given above
+Is the mansions. As for the remainder,
+Multiply it by sixty, and the quotient is nāḍīs;
+Know the palas and breaths in order.
+Set these down for the purpose of the fast calculation.
+In order to make the slow calculation,
+Set down the true Sun in two positions.
+From one, subtract six mansions,
+And if this cannot be done, add half a circle,
+And know that if there is an excess, it is to be discarded.
+Multiply the remainder after discarding by sixty;
+Carry the lower nāḍīs upward.
+Divide by one hundred thirty-five, and take the step from the quotient.
+Five, four, and one; and for the latter, these reversed.
+These are the slow steps of Venus.
+Multiply the true Sun's remainder by the preceding step that is consumed;
+Divide that by one hundred thirty-five; what is obtained
+Should be known as nāḍīs and so forth.
+With what is thus obtained,
+Add to the earlier steps that are consumed;
+For the latter, subtract from those not consumed.
+To the one position of the half-corrected Sun,
+Add and subtract just as for the slow correction of Mars.
+
+For the calculation of Venus's fast correction,
+Set down that same slow result in two positions.
+From one, subtract what was obtained earlier.
+Know to add if lacking, and to discard an excess.
+With the remainder after discarding, take the step.
+Twenty-five three times,
+Twenty-four twice,
+Twenty-two twice,
+Eighteen, fifteen, and eight are the earlier steps.
+Six, thirty-nine, ninety,
+And seventy-three are the latter steps.
+These are the fast steps of Venus.
+Multiply the nāḍīs by the preceding step that is taken;
+Divide that by sixty, and the quotient is nāḍīs;
+Know the palas and breaths in order.
+With what is thus obtained,
+Add to the earlier steps that are consumed,
+And for the latter, subtract from those not consumed.
+In the one position of the slow result,
+Add and subtract just as for the fast correction of Mars.
+
+To Saturn's clear days
+Add one thousand three hundred forty.
+Divide by ten thousand seven hundred sixty-six, and discard the quotient.
+What is obtained from multiplying the remainder by the mansions
+Is the mansions. As for the remainder,
+Multiply it by sixty, and the quotient is nāḍīs;
+Know the palas and breaths in order.
+Set what is found in two positions.
+From one, subtract eighteen mansions.
+Know to add if lacking, and to discard an excess.
+Multiply the remainder after discarding by sixty;
+Carry the lower nāḍīs upward.
+Divide by one hundred thirty-five, and take the step from the quotient.
+Twenty-two, fifteen, and six;
+For the latter, the reverse of these.
+These are the slow steps of Saturn.
+Multiply the remainder by the preceding step that is consumed;
+Divide by one hundred thirty-five, and the quotient makes nāḍīs;
+Know the palas and breaths in order.
+With the values thus obtained,
+Add to the earlier steps consumed, subtract for the latter.
+In the one position of what was found earlier,
+Add and subtract just as for the slow correction of Mars.
+
+For the fast correction, set that same result in two positions.
+From one, subtract the true Sun.
+Know to add if lacking, and to discard an excess.
+With the remainder after discarding, take the step.
+Six and five, and five and four,
+Four and two, and two and zero;
+For the latter, two and four,
+Five and six, and eight and three.
+These are the fast steps of Saturn.
+Multiply the nāḍīs by the preceding step that is taken;
+Divide that by sixty, and what is obtained
+Should be set down in the place of the nāḍīs;
+Know the palas and breaths in order.
+With what is thus obtained,
+Add for the earlier steps taken, subtract for the latter.
+Adding and subtracting in the one slow position
+Is just as for the fast correction of Mars.
+
+This calculation, a wish-fulfilling jewel,
+Drawn from within the supreme isle of jewels,
+The profound and vast Kālacakra Tantra,
+Relying upon the guru's oral instructions,
+Well examined with the eye of wisdom,
+Taken up with mindfulness, alertness, diligence, and respect,
+Strung on a thread of meaningful words:
+Let the intelligent make it an ornament for their necks.
+By the merit that has come from this,
+Like the stainless sun and moon,
+May all beings, every sentient being without exception,
+Attain the king of omniscience.
+
+The Instruction on the Simple Calculation of the Five Planets Individually, composed by the great paṇḍita Śākyaśrībhadra, is complete.
+
+This concludes the translation. The following are translator's notes.
+
+This is a technical astronomical manual of the Kālacakra system. It gives rules for computing the longitudes of the planets. Most of its numbers are written in the Indian "object-number" convention, in which a word stands for a digit: "sky" for zero, "moon" for one, "eye" for two, "fire" for three, "sage" or "mountain" for seven, "nāga" for eight, "season" for six, "teeth" for thirty-two, "Rudra" for eleven, "orifice" for nine, and so on. The digits are read from the units upward. These have been converted into ordinary numbers. The results agree with the known Kālacakra planetary periods: 687 days for Mars, 8,797 (in hundredths of a day) for Mercury, and 4,332 for Jupiter.
+
+The additive constant for Mercury is given in words: sky, class, moon, lineage and sense. Its digits could not be decoded with confidence, so the line keeps the words themselves.
+
+In the Mercury divisor, the text first writes "breath" where its later restatement has "orifice" (nine). It has been read as 8,797. The middle digit of the Jupiter slow steps is likewise "orifice", read as nine.
+
+The obvious scribal slips have been read as the evident words. Examples are "zlos" for "zos" ("consumed") and "rma" for "ma". In the Mercury day count, the text has "gnas ba'i" ("where it stands"). This may be a slip for "dag pa'i" ("true"), as in the parallel Mars line.
+
+"Step" renders the technical term for a tabulated equation-step (khaṇḍa). The phrase for the multiplying step is literally "the one in front of the consumed/taken". It is rendered throughout as the step just beyond those consumed, which is the step being traversed, as the calculation requires. The nāḍī, pala and breath are the time-units used here as subdivisions of the lunar mansion.  Numbers given in the Tibetan in Kālacakra symbolic notation, read from the units upward, are rendered as ordinary numbers. For example, "sky-season" is sixty. The Venus divisor of 2,247 and the Saturn divisor of 10,766 correspond to the periods in days used in Kālacakra astronomy.
+
+The phrase "me sbyin lhag dor" appears to be an abbreviation, or a scribal form of "med (na) sbyin", meaning "add if lacking, discard if in excess". This parallels the fuller wording used for Jupiter, and it has been translated that way rather than as "add three".
+
+For the latter fast steps of Venus, the wording "drug dang sum cu dgu dgu bcu" has been read as six, thirty-nine, ninety, followed by seventy-three. This gives four latter steps, which complete the fourteen-step table: ten earlier steps plus four latter. Their total, 208, balances the total of the earlier steps.
+
+"Half-corrected Sun" renders "nyi ma phyed dag" tentatively.
+
+The following is a note about this translation.
+
+This is an AI-generated translation from the AI Stupa project. It was produced by a careful, doctrine-aware process aiming at a high degree of accuracy, but it has not been reviewed by a human translator and may contain errors. It is offered as a provisional translation for those texts of the Tibetan Buddhist canon that have not yet received an authoritative human translation. Where a published translation exists — above all from 84000: Translating the Words of the Buddha (84000.co) — that translation is definitive and should be preferred; please consult it instead. These translations are released into the public domain (CC0) in the spirit of spreading the Dharma to all corners of the earth.
+
+Just as the Bodhi tree now standing at Bodh Gayā neither is nor is not the same tree beneath which the Buddha attained awakening, so too this stupa is intended as the next generation of stupa — dependently arising according to the conditions of its environment, and ceaselessly proclaiming the Dharma for the benefit of all sentient beings.
+
+May whoever encounters these words derive great benefit.

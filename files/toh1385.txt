@@ -1,0 +1,95 @@
+Calculation of Solar and Lunar Eclipses
+
+The Calculation of Eclipses of the Sun and Moon, known in Tibetan as Nyi zla 'dzin pa'i rtsis, is a short astronomical treatise. Its Sanskrit title is not preserved in the source lines. It opens with homage to glorious Kālacakra and gives verse instructions for predicting solar and lunar eclipses. The procedure starts from the corrected month count and works through multiplication, division, and remainders to find a lunar mansion, which is then refined into ghaṭikās, palas, and breaths. From these figures the reader locates the position of Rāhu's head, the point traditionally associated with eclipses. The work reflects the calendrical and astronomical science of the Kālacakra tradition. It is Toh 1385 in the Tengyur, where it belongs among the treatises connected with the Kālacakra Tantra in the tantra section of the commentarial canon.
+
+Here is the calculation of eclipses of the sun and moon.
+
+Homage to glorious Kālacakra.
+
+The instruction on eclipses of the sun and moon:
+To the corrected month count add eighteen,
+And multiply that by two.
+For the moon add one;
+For the sun add two.
+Then divide by four hundred sixty and discard the quotient.
+If there is nothing to discard, keep the number itself.
+Multiply the remainder by twenty-seven,
+Divide by four hundred sixty, and what is obtained
+Should be set in the place of the lunar mansion.
+Multiply the remainder by sixty,
+Divide by the same divisor as above, and what is obtained
+Should be known as ghaṭikās.
+Know the palas and the breaths in the same way, in turn.
+What is thus obtained, subtracted from the lunar mansions,
+Leaves as remainder the lunar mansion of Rāhu's head.
+If that and the lunar mansion of the sun or moon
+Are equal, Rāhu's head eclipses.
+If they are not equal, add half of the lunar mansions:
+That gives the lunar mansion of Rāhu's tail.
+If that and the lunar mansion of the sun or moon
+Are equal, Rāhu's tail eclipses.
+
+Further, for an eclipse of the moon:
+Add together the corrected half of Rāhu
+And the corrected sun.
+If this completes the lunar mansions, or else discard the excess over half,
+And if zero appears, the moon
+Will be eclipsed without doubt.
+When the three are equal and zero appears,
+The sun will certainly be eclipsed.
+
+As to the time at which the eclipse occurs:
+Know the length of day and night,
+And combine it with the ghaṭikās of the weekday.
+Match the direction to the direction of the lunar mansion.
+
+As to how large or small the eclipse is:
+Take the ghaṭikās and smaller units of the weekday
+And the ghaṭikās and smaller units of the lunar mansion,
+Add them together with the lunar mansion,
+And compare with Rāhu together with his lunar mansion.
+If they are equal, the whole moon is eclipsed.
+If either one exceeds by fifteen,
+Three quarters will be eclipsed.
+If either exceeds by thirty, half is eclipsed.
+Likewise for a third and so on:
+Calculate precisely and announce it well.
+If either one exceeds by forty-five,
+Though they travel together, no eclipse occurs.
+
+As to how many ghaṭikās the eclipse lasts:
+Whether the moon is eclipsed in full,
+Or two thirds, half and so on are eclipsed,
+It is eclipsed for up to ten ghaṭikās.
+If a small part, such as a quarter, is eclipsed,
+It lasts five or six ghaṭikās and so on.
+The learned should calculate and announce it well.
+
+In general, every six months
+The moon is usually eclipsed.
+At times an eclipse is possible even at five.
+It is also possible that within twelve months
+There is no eclipse at all.
+Since the sun is eclipsed at the new moon
+Following a full moon at which the moon was eclipsed,
+One should calculate in every case.
+Whether the sun is eclipsed largely or slightly
+Is known at the point where zero appears.
+Here the moon is eclipsed at the juncture
+Of the full moon and the sixteenth day,
+And the sun at the juncture of the new moon
+And the first day: so the Sage has taught.
+
+The Instruction on the Calculation of Glorious Kālacakra, composed by the great Kashmiri paṇḍita Śākyaśrībhadra, is complete.
+
+This concludes the translation. The following are translator's notes.
+
+The numerical values are read from Tibetan symbolic number words, taken in reverse order as usual: "nāga, moon" as 18, "eyes" as 2, "sky, season, ocean" as 460 (twice the 230-month Rāhu cycle of Kālacakra astronomy), and "stars" as the 27 lunar mansions. The phrase rendered "if zero appears" reads "thig le sha rna," which is taken as a slip for "thig le shar na," matching the later lines. "At times even at five" reads "ldan 'ang," which is taken as a slip for "lnga 'ang" ("even at five [months]"). A ghaṭikā is one sixtieth of a day, and a pala is one sixtieth of a ghaṭikā.
+
+The following is a note about this translation.
+
+This is an AI-generated translation from the AI Stupa project. It was produced by a careful, doctrine-aware process aiming at a high degree of accuracy, but it has not been reviewed by a human translator and may contain errors. It is offered as a provisional translation for those texts of the Tibetan Buddhist canon that have not yet received an authoritative human translation. Where a published translation exists — above all from 84000: Translating the Words of the Buddha (84000.co) — that translation is definitive and should be preferred; please consult it instead. These translations are released into the public domain (CC0) in the spirit of spreading the Dharma to all corners of the earth.
+
+Just as the Bodhi tree now standing at Bodh Gayā neither is nor is not the same tree beneath which the Buddha attained awakening, so too this stupa is intended as the next generation of stupa — dependently arising according to the conditions of its environment, and ceaselessly proclaiming the Dharma for the benefit of all sentient beings.
+
+May whoever encounters these words derive great benefit.
