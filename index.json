@@ -25171,16 +25171,20 @@
   "corpus": "tengyur",
   "toh": 1406,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sricakrasamvaramulatantrapanjika",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "Commentary on the Difficult Points of the Glorious Root Tantra of Cakrasaṃvara",
+  "sanskrit": "Śrīcakrasaṃvaramūlatantrapañjikā",
+  "category": "Tantra",
+  "tags": [
+   "Commentary",
+   "Ritual",
+   "Meditation"
+  ],
+  "explainer": "The Commentary on the Difficult Points of the Glorious Root Tantra of Cakrasaṃvara, known in Sanskrit as the Śrīcakrasaṃvaramūlatantrapañjikā and in Tibetan as dpal 'khor lo sdom pa'i rtsa ba'i rgyud kyi dka' 'grel, is an Indian commentary that explains the obscure and challenging passages of the root tantra of Cakrasaṃvara, a central scripture of the highest yoga tantra tradition. It opens with homages to Mañjuvajra and to the glorious Vajraḍāka, and with a verse praising the ultimate nature of all things, equal to stainless space, before the author vows to write the commentary. The work then takes up interpretive problems raised about the tantra, beginning with the objection that the tantra lacks the customary opening words \"Thus did I hear,\" and it weighs the views of earlier interpreters in response. It is Toh 1406 in the Tengyur, where it belongs to the tantra commentaries, among the many exegetical works devoted to the Cakrasaṃvara cycle.",
+  "pdf": "files/toh1406.pdf",
+  "txt": "files/toh1406.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-05"
  },
  {
   "corpus": "tengyur",
@@ -25201,31 +25205,38 @@
   "corpus": "tengyur",
   "toh": 1408,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Samantagunasalinanamatika",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "A Commentary Called \"The Abode of All Qualities\"",
+  "sanskrit": "Samantaguṇaśālinī-nāma-ṭīkā",
+  "category": "Tantra",
+  "tags": [
+   "Commentary",
+   "Ritual"
+  ],
+  "explainer": "The Commentary Called \"The Abode of All Qualities,\" known in Sanskrit as the Samantaguṇaśālinī nāma ṭīkā and in Tibetan as Yon tan ma lus pa'i gnas zhes bya ba'i 'grel pa, is a detailed explanatory commentary on the tantric teachings of Cakrasaṃvara. It opens with homage to glorious Cakrasaṃvara, the protector endowed with the three wheels. The author then says he writes through the kindness of his guru, without pride in his learning, both to meet the wishes of others and as a reminder for himself. Before taking up the text itself, it sets out the customary preliminaries of Indian commentarial writing: the subject matter, the words that express it, the purpose, and the purpose of that purpose. It is Toh 1408 in the Tengyur, where it belongs to the class of tantra commentaries, among the works devoted to the Cakrasaṃvara cycle.",
+  "pdf": "files/toh1408.pdf",
+  "txt": "files/toh1408.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-05"
  },
  {
   "corpus": "tengyur",
   "toh": 1409,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Gnyis kai bshad sbyar",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "A Commentary on Both",
+  "sanskrit": "Ubhayanibandha",
+  "category": "Tantra",
+  "tags": [
+   "Commentary",
+   "Ritual",
+   "Meditation"
+  ],
+  "explainer": "A Commentary on Both, whose Sanskrit title appears in the source as Ubhaya Nibidhā, is a short tantric work that clarifies obscure passages in an earlier \"difficult-points\" commentary connected with the practice of Cakrasaṃvara. After paying homage to glorious Cakrasaṃvara, the author says he follows the view of the master Koṅkana and will write down instructions wherever that commentary is unclear. He then explains key phrases from the meditative visualization: how the celestial palace and its deities, including Vajravārāhī, pervade all of space, and how, right after meditation on emptiness, the practitioner sets up the protective vajra enclosure with its fence, lattice, canopy, and ring of fire through a sequence of mantras. The work is Toh 1409 in the Tengyur, where it belongs among the commentaries on the tantras, specifically the literature of the Cakrasaṃvara cycle.",
+  "pdf": "files/toh1409.pdf",
+  "txt": "files/toh1409.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-05"
  },
  {
   "corpus": "tengyur",
