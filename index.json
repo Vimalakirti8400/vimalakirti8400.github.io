@@ -25257,16 +25257,20 @@
   "corpus": "tengyur",
   "toh": 1411,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Laghusamvaratantrapatalabhisandhi",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Connections of the Chapters of the Laghusaṃvara Tantra",
+  "sanskrit": "Laghusaṃvaratantrapaṭalābhisandhi",
+  "category": "Tantra",
+  "tags": [
+   "Commentary",
+   "Prose",
+   "Meditation"
+  ],
+  "explainer": "The Connections of the Laghusaṃvara Tantra, known in Sanskrit as the Laghusaṃvaratantrapaṭalābhisandhi and in Tibetan as sdom pa'i rgyud chung ngu'i mtshams sbyor, is a short commentarial work that explains how the chapters of the Laghusaṃvara Tantra, the root tantra of the Cakrasaṃvara cycle, fit together as a coherent whole. Opening with homage to glorious Vajraḍāka, it presents the tantra's meaning as contained in the two stages of generation and completion, and describes a threefold structure: the first chapter teaches everything in brief, the chapters from the second through the fiftieth unfold it in detail, and the final chapter draws it all together into one. The text presents this reading as the intention of the master Nāropa, and it begins its explanation by showing that in the secret mantra tradition empowerment comes first, itself preceded by the maṇḍala. It is Toh 1411 in the Tengyur, where it belongs among the commentaries on the tantras, specifically the explanatory literature of the Cakrasaṃvara tradition.",
+  "pdf": "files/toh1411.pdf",
+  "txt": "files/toh1411.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-06"
  },
  {
   "corpus": "tengyur",
@@ -25332,16 +25336,20 @@
   "corpus": "tengyur",
   "toh": 1416,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Guhyavajratantrarajavrtti",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "Commentary on the King of Tantras, the Secret Vajra",
+  "sanskrit": "Guhyavajratantrarājavṛtti",
+  "category": "Tantra",
+  "tags": [
+   "Commentary",
+   "Doctrinal",
+   "Meditation"
+  ],
+  "explainer": "The Commentary on the King of Tantras, the Secret Vajra, known in Sanskrit as the Guhyavajratantrarājavṛtti and in Tibetan as gsang ba rdo rje'i rgyud kyi rgyal po'i 'grel pa, is a tantric commentary connected with the Cakrasaṃvara cycle of teachings. Opening with homage to glorious Samantabhadra, its author says the work is meant for yogins of the present degenerate age of strife, to refute mistaken paths and show the true one. It proceeds by explaining key words of the root text: the word glorious, for example, is read as nondual wisdom and the self-aware, illusion-like knowing of all things. That meaning is then related in turn to the vase, secret, and wisdom-gnosis empowerments and to the meditative stages of practice, such as the generation stage. The work is Toh 1416 in the Tengyur, where it belongs among the commentaries on the tantras.",
+  "pdf": "files/toh1416.pdf",
+  "txt": "files/toh1416.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-06"
  },
  {
   "corpus": "tengyur",
