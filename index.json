@@ -25441,31 +25441,39 @@
   "corpus": "tengyur",
   "toh": 1422,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Yoginisamcaryanibandha",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "An Explanatory Commentary on the Complete Conduct of the Yoginīs",
+  "sanskrit": "Yoginīsaṃcāryanibandha",
+  "category": "Tantra",
+  "tags": [
+   "Commentary",
+   "Ritual",
+   "Verse"
+  ],
+  "explainer": "An Explanatory Commentary on the Complete Conduct of the Yoginīs, known in Sanskrit as the Yoginīsaṃcāryanibandha, is a tantric commentary on the Yoginīsaṃcāra, a scripture associated with the Cakrasaṃvara cycle of the yoginī tantras. It opens with homage to Lokeśvara and a verse praising the blissful, inexpressible mind that takes bodily form for the benefit of beings, embraced by its consort. It then explains the tantra itself, beginning with why the scripture lacks the customary opening words \"Thus did I hear.\" In answer it presents the view of some masters that the Buddha abides forever and never passes into final nirvāṇa, so no compiler needed to supply such an introduction. The work is Toh 1422 in the Tengyur, where it belongs among the commentaries on the highest yoga tantras.",
+  "pdf": "files/toh1422.pdf",
+  "txt": "files/toh1422.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-08"
  },
  {
   "corpus": "tengyur",
   "toh": 1423,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Rnal byor ma kun spyod kyi grel pa",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "Commentary on the Yoginīsaṃcāra",
+  "sanskrit": "Yoginīsaṃcāranibandha",
+  "category": "Tantra",
+  "tags": [
+   "Commentary",
+   "Prose",
+   "Ritual"
+  ],
+  "explainer": "The Commentary on the Yoginīsaṃcāra, known in Tibetan as Rnal 'byor ma kun spyod kyi 'grel pa, is a tantric commentary on the Yoginīsaṃcāra, a Sanskrit-titled explanatory tantra in the cycle of glorious Cakrasaṃvara. The commentator opens with homage to the Master of the Jewel Isle. He then explains that the Yoginīsaṃcāra is the later tantra of the Ocean of Knowledge and divides it into the tantra of the origin of the tantra and the actual tantra. Its seventeen chapters, he says, teach the generation stage, the completion stage, and the common rites. Proceeding passage by passage, the work clarifies the meaning of the root verses, beginning with the tantra of means that sets out the body. It is Toh 1423 in the Tengyur, where it belongs among the tantra commentaries devoted to the Cakrasaṃvara literature.",
+  "pdf": "files/toh1423.pdf",
+  "txt": "files/toh1423.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-08"
  },
  {
   "corpus": "tengyur",
