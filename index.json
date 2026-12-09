@@ -25479,31 +25479,37 @@
   "corpus": "tengyur",
   "toh": 1424,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Khasamananamatika",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Extensive Commentary on the Tantra Called Equal to Space",
+  "sanskrit": "Khasamanāmaṭīkā",
+  "category": "Tantra",
+  "tags": [
+   "Commentary",
+   "Doctrinal"
+  ],
+  "explainer": "The Extensive Commentary on the Tantra Called Equal to Space, known in Sanskrit as the Khasamanāmaṭīkā and in Tibetan by a title meaning \"the extensive commentary equal to space,\" is a Buddhist tantric commentary that explains the short scripture called the Tantra Equal to Space. Opening with homage to the glorious Vajrasattva, the author vows to set out the meaning of that tantra and then explains that the Blessed One Vajradhara is the awakening of the buddhas, whose defining characteristic is the transformation of the basis. It proceeds to analyze this basis, describing the continuum of mind as a kind of body that remains dysfunctional for as long as it carries the habitual tendencies that seed afflicted states, and so it frames tantric awakening as a fundamental purification of mind and body. The work is Toh 1424 in the Tengyur, where it belongs to the collection of Indian commentaries on the tantras.",
+  "pdf": "files/toh1424.pdf",
+  "txt": "files/toh1424.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-09"
  },
  {
   "corpus": "tengyur",
   "toh": 1425,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sricakrasamvaranamasatatastakastotra",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "Praise of the Hundred and Eight Names of Glorious Cakrasaṃvara",
+  "sanskrit": "Śrīcakrasaṃvaranāmāṣṭaśatakastotra",
+  "category": "Hymns of Praise (Stotra)",
+  "tags": [
+   "Verse",
+   "Devotional"
+  ],
+  "explainer": "The Praise of the Hundred and Eight Names of Glorious Cakrasaṃvara, known in Sanskrit as the Śrī Cakrasaṃvara Nāma Śatāṣṭaka Stotra and in Tibetan as dpal 'khor lo sdom pa'i mtshan brgya rtsa brgyad pa'i bstod pa, is a devotional hymn addressed to Cakrasaṃvara, one of the principal meditational deities of the highest yoga tantras. Opening with homage to glorious Vajraḍāka, the verses extol the deity through a litany of epithets and vivid imagery, portraying a wrathful blue-bodied figure blazing like the fire at the end of an aeon. He is seated on a sun disc, holds the khaṭvāṅga staff and vajra, and has overpowered the gods of the Hindu pantheon. Interwoven with sacred mantric syllables, the praise also evokes his union with his consort and the wheel of compassion he emanates, joining poetic veneration with the visualization of tantric practice. It is Toh 1425 in the Tengyur, where it belongs to the collection of tantric commentarial works, specifically the hymns of praise associated with the Cakrasaṃvara cycle.",
+  "pdf": "files/toh1425.pdf",
+  "txt": "files/toh1425.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-09"
  },
  {
   "corpus": "tengyur",
