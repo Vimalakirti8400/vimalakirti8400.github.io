@@ -25515,31 +25515,39 @@
   "corpus": "tengyur",
   "toh": 1426,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Tattvagarbhasadhana",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Sādhana of the Essence of Reality",
+  "sanskrit": "Tattvagarbhasādhana",
+  "category": "Tantra",
+  "tags": [
+   "Ritual",
+   "Meditation",
+   "Verse"
+  ],
+  "explainer": "The Sādhana of the Essence of Reality, known in Sanskrit as the Tattvagarbhasādhana and in Tibetan as De kho na nyid kyi snying po sgrub pa, is a tantric meditation manual devoted to Saṃvara, the wrathful deity at the heart of the Cakrasaṃvara cycle of Buddhist tantra. It opens with homage to glorious Vajraḍāka and a verse portraying Saṃvara trampling the Harmer and Pārvatī, wearing elephant and tiger skins, adorned with snakes and a garland of heads, and embracing his consort, his body clear as the sky. The text then guides the practitioner through the day, beginning with rising and washing and moving into a contemplative vision in which the three worlds, filled with the afflictions in the form of spirits and wandering skeletons, are imagined as a charnel ground at whose center the yogin takes his seat to perform the sādhana. The work is Toh 1426 in the Tengyur, where it belongs among the tantric commentaries and practice texts associated with the Cakrasaṃvara tradition.",
+  "pdf": "files/toh1426.pdf",
+  "txt": "files/toh1426.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-10"
  },
  {
   "corpus": "tengyur",
   "toh": 1427,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sribhagavadabhisamaya",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Clear Realization of the Glorious Blessed One",
+  "sanskrit": "Śrībhagavadabhisamaya",
+  "category": "Tantra",
+  "tags": [
+   "Meditation",
+   "Ritual",
+   "Prose"
+  ],
+  "explainer": "The Clear Realization of the Glorious Blessed One, known in Sanskrit as Śrī Bhagavad Abhisamaya and in Tibetan as Dpal bcom ldan 'das mngon par rtogs pa, is a short tantric meditation manual, or sādhana, centered on the deity Heruka. After paying homage to Vajrasattva, it instructs the practitioner first to cultivate the four immeasurable attitudes of love, compassion, joy, and equanimity, and then to take on the divine identity of the deity by recognizing the five aggregates as the five buddha figures Vairocana, Vajrasūrya, Padmanarteśvara, Vajrarāja, and Vajrasattva, all embodied in glorious Heruka as the nature of every Tathāgata. It goes on to place a series of vajra deities on the eyes, ears, nose, mouth, sense of touch, and all the sense bases, and to correlate the physical elements with enlightened forms, transforming the practitioner's ordinary body and senses into a divine mandala. The work is Toh 1427 in the Tengyur, where it belongs among the commentarial and ritual texts on the highest yoga tantras, most likely within the cycle associated with Heruka and Cakrasaṃvara.",
+  "pdf": "files/toh1427.pdf",
+  "txt": "files/toh1427.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-10"
  },
  {
   "corpus": "tengyur",
