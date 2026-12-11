@@ -7651,16 +7651,20 @@
   "corpus": "kangyur",
   "toh": 453,
   "suffix": "",
-  "state": "awaiting",
-  "title": "The beginning chapter of the supremely great vajra",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Glorious Secret of All Tathāgatas, the Great Yoga called Complete Victory, the King of Tantras of Nondual Equality, the Great Supreme Glorious Vajra: The First Section",
+  "sanskrit": "Śrīsarvatathāgataguhyatantrayogamahārājādvayasamatāvijayanāmavajraśrīvaramahākalpādi",
+  "category": "Tantra",
+  "tags": [
+   "Root text",
+   "Ritual",
+   "Meditation"
+  ],
+  "explainer": "The Glorious Secret of All Tathāgatas, the Great Yoga called Complete Victory, the King of Tantras of Nondual Equality, the Great Supreme Glorious Vajra: The First Section, known in Sanskrit as the Śrī Sarvatathāgataguhyatantra Yoga Mahārāja Advayasamatāvijaya, and in Tibetan by a title beginning Dpal de bzhin gshegs pa thams cad kyi gsang ba rnal 'byor chen po rnam par rgyal ba, is a Buddhist tantra devoted to the theme of nondual equality. After paying homage to Vajrasattva as the very self of all tathāgatas, it opens in the traditional manner with \"Thus did I hear,\" presenting the Blessed One as the vajra of body, speech, and mind of all buddhas, absorbed in union with the vajra consorts, and announcing a teaching described as more secret even than the secret. Composed largely in verse, it unfolds as a revelation of esoteric doctrine and practice centered on the Vajra Holder as lord of all the tathāgatas. It is Toh 453 in the Kangyur, where it belongs among the tantras of the highest yoga class.",
+  "pdf": "files/toh453.pdf",
+  "txt": "files/toh453.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-11"
  },
  {
   "corpus": "kangyur",
@@ -25553,16 +25557,19 @@
   "corpus": "tengyur",
   "toh": 1428,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sricakrasamvarastotrasarvarthasiddhivisuddhacudamani",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Praise of Glorious Cakrasaṃvara called The Pure Crown Jewel That Accomplishes All Aims",
+  "sanskrit": "Śrīcakrasaṃvarastotrasarvārthasiddhiviśuddhacūḍāmaṇi-nāma",
+  "category": "Hymns of Praise (Stotra)",
+  "tags": [
+   "Verse",
+   "Devotional"
+  ],
+  "explainer": "The Praise of Glorious Cakrasaṃvara called The Pure Crown Jewel That Accomplishes All Aims, known in Sanskrit as Śrīcakrasaṃvarastotra Sarvārthasiddhiviśuddhacūḍāmaṇi and in Tibetan as dpal 'khor lo sdom pa'i bstod pa don thams cad grub pa rnam dag gtsug gi nor bu, is a devotional hymn in verse addressed to Cakrasaṃvara, a principal deity of the Buddhist tantras. The hymn honors Cakrasaṃvara as a body arisen from the expanse of compassion and as a wisdom body free of all afflictions, a terrifying hero blazing like the fire at the end of an eon who nonetheless works for the welfare of beings through illusory emanations. It also praises the deity's iconography, including the topknot of matted locks adorned with a crossed vajra that signifies the activities of the five buddha families, and describes him as lord of all ḍākas. This work is Toh 1428 in the Tengyur, where it belongs among the praises connected with the Cakrasaṃvara cycle within the tantric section of the collection.",
+  "pdf": "files/toh1428.pdf",
+  "txt": "files/toh1428.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-11"
  },
  {
   "corpus": "tengyur",
