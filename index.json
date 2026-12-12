@@ -8338,6 +8338,25 @@
  },
  {
   "corpus": "kangyur",
+  "toh": 489,
+  "suffix": "",
+  "state": "translated",
+  "title": "The Noble Perfection of Wisdom Approach in One Hundred and Fifty Lines",
+  "sanskrit": "Āryaprajñāpāramitānayaśatapañcāśatikā",
+  "category": "Perfection of Wisdom (Prajñāpāramitā)",
+  "tags": [
+   "Prose",
+   "Doctrinal",
+   "Mantra"
+  ],
+  "explainer": "The Noble Perfection of Wisdom Approach in One Hundred and Fifty Lines, known in Sanskrit as the Ārya Prajñāpāramitā Naya Śatapañcāśatikā and in Tibetan as Phakpa Sherab kyi Pharol tu Chinpé Tsul Gya Ngachupa, is a short scripture that joins the teachings of the perfection of wisdom with the outlook of esoteric Buddhism. It opens with homage to the Perfection of Wisdom as a blessed lady, then sets the scene in the heavenly abode of the god-king who controls the emanations of others, at the summit of the desire realm. There the Buddha appears as the lord of great yogins and the mother of all the tathāgatas, having realized the sameness of all phenomena. In this setting the text presents the purity and emptiness of all things in a concise, ritually oriented form closely tied to the yoga tantra tradition. It is catalogued as Toh 489 in the Kangyur, where it is placed among the tantra texts, and a version of the same work also appears in the Kangyur's collection of perfection of wisdom sūtras.",
+  "pdf": "files/toh489.pdf",
+  "txt": "files/toh489.txt",
+  "link84000": "",
+  "date": "2026-12-12"
+ },
+ {
+  "corpus": "kangyur",
   "toh": 490,
   "suffix": "",
   "state": "translated",
@@ -25575,16 +25594,20 @@
   "corpus": "tengyur",
   "toh": 1429,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sricakrasamvarasadhanatattvasamgraha",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Sādhana of Glorious Cakrasaṃvara Called A Compendium of Reality",
+  "sanskrit": "Śrīcakrasaṃvarasādhanatattvasaṃgrahanāma",
+  "category": "Tantra",
+  "tags": [
+   "Ritual",
+   "Meditation",
+   "Verse"
+  ],
+  "explainer": "The Sādhana of Glorious Cakrasaṃvara Called A Compendium of Reality, known in Sanskrit as Śrīcakrasaṃvarasādhanatattvasaṃgraha, is a tantric meditation manual devoted to Cakrasaṃvara, the principal deity of a major cycle of Buddhist highest yoga tantra. After paying homage to Vajrasattva, to the guru, and to the vajra ḍākas and ḍākinīs of the three realms, the author promises to explain the \"rite of the three bodies,\" a practice framed as a precious compendium of the essential reality. The instructions begin with the practitioner's preparation: the yogin, purified through mantra, withdraws to a secluded place with all necessary requisites and generates the mind set on awakening for the benefit of all beings before proceeding into the deity's visualization and worship. The work is Toh 1429 in the Tengyur, where it belongs among the commentarial and ritual treatises on the Cakrasaṃvara tantras, the class of practical sādhana texts that guide meditators through the stages of deity yoga.",
+  "pdf": "files/toh1429.pdf",
+  "txt": "files/toh1429.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-12"
  },
  {
   "corpus": "tengyur",
