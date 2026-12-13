@@ -25613,16 +25613,19 @@
   "corpus": "tengyur",
   "toh": 1430,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sricakrasamvaramandalavidhitattvavatara",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Rite of the Maṇḍala of Glorious Cakrasaṃvara, called Entry into Suchness",
+  "sanskrit": "Śrīcakrasaṃvaramaṇḍalavidhitattvāvatāra-nāma",
+  "category": "Tantra",
+  "tags": [
+   "Ritual",
+   "Verse"
+  ],
+  "explainer": "The Rite of the Maṇḍala of Glorious Cakrasaṃvara, called Entry into Suchness, known in Sanskrit as Śrīcakrasaṃvaramaṇḍalavidhitattvāvatāra, is a tantric ritual manual whose Tibetan title carries the same meaning. It opens with homage to Vajrasattva, praised as the supreme guru and teacher of the world, and then sets out to explain the rite of the great maṇḍala of Cakrasaṃvara as an entry into suchness, the true nature of reality. The work begins with the preliminaries to empowerment, describing the qualities expected of a disciple who requests initiation, such as faith, steadiness, and avoidance of extremes. It is Toh 1430 in the Tengyur, where it belongs among the Indian commentarial and ritual works on the Cakrasaṃvara cycle of highest yoga tantra.",
+  "pdf": "files/toh1430.pdf",
+  "txt": "files/toh1430.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-13"
  },
  {
   "corpus": "tengyur",
