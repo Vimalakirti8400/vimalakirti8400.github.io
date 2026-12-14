@@ -8644,6 +8644,25 @@
  },
  {
   "corpus": "kangyur",
+  "toh": 506,
+  "suffix": "",
+  "state": "translated",
+  "title": "The Noble Dhāraṇī Called \"The King of Detailed Rites of the Supreme Secret: The Secret of the Well-Established Vast Palace of the Great Jewel\"",
+  "sanskrit": "Āryamahāmaṇivipulavimānasupratiṣṭhitaguhyaparamarahasyakalparājanāmadhāraṇī",
+  "category": "Dhāraṇī",
+  "tags": [
+   "Ritual",
+   "Mantra",
+   "Prose"
+  ],
+  "explainer": "The Noble Dhāraṇī Called \"The King of Detailed Rites of the Supreme Secret: The Secret of the Well-Established Vast Palace of the Great Jewel,\" known in Sanskrit as the Ārya Mahāmaṇivipulavimānasupratiṣṭhitaguhyaparamarahasyakalparāja nāma dhāraṇī and in Tibetan as the Phags pa nor bu chen po rgyas pa'i gzhal med khang shin tu rab tu gnas pa gsang ba dam pa'i gsang ba'i cho ga zhib mo'i rgyal po, is a dhāraṇī scripture concerned with esoteric ritual practice. It opens at the great city of Rājagṛha, where the Buddha, having defeated vast hosts of māras and subdued the Mīmāṃsakas, wandering ascetics, naked ascetics, and other non-Buddhist teachers, has crossed beyond the faults of saṃsāra. The text then sets out the secret dhāraṇī and its detailed rites, associated with the image of a magnificent jeweled palace. It is Toh 506 in the Kangyur, where it belongs to the tantra section among the ritual-oriented works generally classed as action tantras.",
+  "pdf": "files/toh506.pdf",
+  "txt": "files/toh506.txt",
+  "link84000": "",
+  "date": "2026-12-14"
+ },
+ {
+  "corpus": "kangyur",
   "toh": 507,
   "suffix": "",
   "state": "translated",
@@ -25649,16 +25668,20 @@
   "corpus": "tengyur",
   "toh": 1432,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sri cakrasamvarasadhana",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Means of Accomplishing Glorious Cakrasaṃvara",
+  "sanskrit": "Śrīcakrasaṃvarasādhana",
+  "category": "Tantra",
+  "tags": [
+   "Ritual",
+   "Meditation",
+   "Verse"
+  ],
+  "explainer": "The Means of Accomplishing Glorious Cakrasaṃvara, known in Sanskrit as the Śrīcakrasaṃvarasādhana and in Tibetan as Pal Khorlo Dompé Druptap, is a short tantric meditation manual, or sādhana, devoted to Cakrasaṃvara, the principal deity of one of the most important cycles of Buddhist Highest Yoga Tantra. Opening with homage to the glorious Vajraḍākinī and a verse describing the ideal yogin, one devoted to the welfare of all beings and free of outward conceptual thought, it guides the practitioner through a daily practice that begins at dawn. The practitioner takes a nectar pill, reflects on the meaning of the name Śrī Heruka, and visualizes a seed syllable upon a moon at the heart whose radiating light purifies body, speech, and mind and summons the accomplished ones. It is Toh 1432 in the Tengyur, where it belongs among the tantric treatises and practice texts of the Cakrasaṃvara tradition.",
+  "pdf": "files/toh1432.pdf",
+  "txt": "files/toh1432.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-14"
  },
  {
   "corpus": "tengyur",
