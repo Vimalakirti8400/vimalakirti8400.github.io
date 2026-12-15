@@ -12976,6 +12976,25 @@
  },
  {
   "corpus": "kangyur",
+  "toh": 745,
+  "suffix": "",
+  "state": "translated",
+  "title": "The Hundred and Eight Names of the Venerable Noble Tārā",
+  "sanskrit": "Āryatārābhaṭṭārikānāmāṣṭaśataka",
+  "category": "Dhāraṇī",
+  "tags": [
+   "Verse",
+   "Devotional",
+   "Narrative"
+  ],
+  "explainer": "The Hundred and Eight Names of the Venerable Noble Tārā, known in Sanskrit as the Āryatārābhaṭṭārikānāmāṣṭaśataka and in Tibetan as rje btsun ma 'phags ma sgrol ma'i mtshan brgya rtsa brgyad pa, is a devotional hymn celebrating the female bodhisattva Tārā through a litany of her many names and epithets. It opens with homage to Tārā and then sets its scene on the glorious mountain of Potala, a lush and fragrant paradise of waterfalls, flowering trees, singing birds, and celestial musicians, frequented by sages, siddhas, and hosts of bodhisattvas. In this setting the text introduces the recitation of Tārā's one hundred and eight names, a practice traditionally valued for invoking her protection and compassionate aid. It is Toh 745 in the Kangyur, where it belongs among the tantra texts, alongside other works of praise, names, and dhāraṇī devoted to Tārā.",
+  "pdf": "files/toh745.pdf",
+  "txt": "files/toh745.txt",
+  "link84000": "",
+  "date": "2026-12-15"
+ },
+ {
+  "corpus": "kangyur",
   "toh": 746,
   "suffix": "",
   "state": "awaiting",
@@ -25687,16 +25706,19 @@
   "corpus": "tengyur",
   "toh": 1433,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sricakrasamvarapancakrama",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Five Stages of Glorious Cakrasaṃvara",
+  "sanskrit": "Śrīcakrasaṃvarapañcakrama",
+  "category": "Tantra",
+  "tags": [
+   "Verse",
+   "Meditation"
+  ],
+  "explainer": "The Five Stages of Glorious Cakrasaṃvara, known in Sanskrit as Śrīcakrasaṃvarapañcakrama and in Tibetan as dpal 'khor lo sdom pa'i rim pa lnga pa, is a short verse treatise on the esoteric practice of the Cakrasaṃvara tantra. After paying homage to Padmanarteśvara, it sets out to explain the hidden stage of blessing, a realization said to arise in a single instant purely through the guru's blessing, with the guru himself identified as Saṃvara, the heart of all the ḍākinīs. The text sets this direct path apart from ordinary ritual activity, declaring that it needs no rosary recitation, deity worship, calendrical observance, fire offering, or chanting. What it requires is a devoted disciple, free of conceptual thought and fear, in whom the wisdom that is the domain of the Omniscient One awakens and brings supreme purity. It is Toh 1433 in the Tengyur, where it belongs among the treatises and practice texts associated with the Cakrasaṃvara cycle of the Highest Yoga Tantras.",
+  "pdf": "files/toh1433.pdf",
+  "txt": "files/toh1433.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-15"
  },
  {
   "corpus": "tengyur",
