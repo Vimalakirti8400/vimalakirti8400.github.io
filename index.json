@@ -26135,16 +26135,20 @@
   "corpus": "tengyur",
   "toh": 1456,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sricakrasamvaragarbhattvasiddhi",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Accomplishment of the Suchness of the Essence of Glorious Cakrasaṃvara",
+  "sanskrit": "Śrīcakrasaṃvaragarbhatattvasiddhi",
+  "category": "Tantra",
+  "tags": [
+   "Verse",
+   "Meditation",
+   "Doctrinal"
+  ],
+  "explainer": "The Accomplishment of the Suchness of the Essence of Glorious Cakrasaṃvara, known in Sanskrit as the Śrī Cakrasaṃvaragarbhatattvasiddhi, is a short tantric treatise devoted to the practice and realization associated with the deity Cakrasaṃvara. It opens with a homage to innate wisdom, described as the union of method and wisdom in which conventional and ultimate truth are indivisible and bliss and emptiness converge. The author then sets out to explain the means by which one comes to realize self-awareness, praised as the highest of minds and a precious jewel that cuts through the bonds of cyclic existence, and turns to the qualities of the female partner in the practices of the completion stage. The work is Toh 1456 in the Tengyur, where it belongs among the Indian commentarial and practice texts on the Cakrasaṃvara cycle of the highest yoga tantras.",
+  "pdf": "files/toh1456.pdf",
+  "txt": "files/toh1456.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-17"
  },
  {
   "corpus": "tengyur",
