@@ -26397,16 +26397,19 @@
   "corpus": "tengyur",
   "toh": 1470,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sricakrasamvarasekakriyakrama",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Stages of the Rite of Empowerment of Glorious Cakrasaṃvara",
+  "sanskrit": "Śrīcakrasaṃvarābhiṣekakriyākrama",
+  "category": "Tantra",
+  "tags": [
+   "Ritual",
+   "Verse"
+  ],
+  "explainer": "The Stages of the Rite of Empowerment of Glorious Cakrasaṃvara, known in Sanskrit as Śrīcakrasaṃvaraṣekakriyākrama and in Tibetan as Dpal 'khor lo sdom pa'i dbang gi bya ba'i rim pa, is a ritual manual explaining how a qualified master confers tantric empowerment on a disciple within the Cakrasaṃvara system. Opening with homage to the Hero Saṃvara, \"who binds all things into one,\" it first sets out what the officiating yogin must have accomplished: proper empowerment and authorization, skill in the four yogas, and completion of the mantra recitation. It then describes how he should carefully examine a prospective disciple, take up residence in a maṇḍala house safe from dangers such as kings and thieves, and worship a maṇḍala of colored powders or one painted on cloth with the five offerings before proceeding through the stages of the rite. It is Toh 1470 in the Tengyur, where it belongs among the tantric treatises and ritual texts devoted to the Cakrasaṃvara cycle of the Highest Yoga Tantras.",
+  "pdf": "files/toh1470.pdf",
+  "txt": "files/toh1470.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-18"
  },
  {
   "corpus": "tengyur",
