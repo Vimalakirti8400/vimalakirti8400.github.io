@@ -26472,16 +26472,19 @@
   "corpus": "tengyur",
   "toh": 1474,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Dpal khor lo sdom pai zhi bai sbyin sreg gi cho ga bsdus pa",
+  "state": "translated",
+  "title": "The Abridged Rite of the Pacifying Fire Offering of Glorious Cakrasaṃvara",
   "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "category": "Tantra",
+  "tags": [
+   "Ritual",
+   "Prose"
+  ],
+  "explainer": "The Abridged Rite of the Pacifying Fire Offering of Glorious Cakrasaṃvara, known in Tibetan as dpal 'khor lo sdom pa'i zhi ba'i sbyin sreg gi cho ga bsdus pa, is a brief ritual manual for performing a homa, or fire offering, whose purpose is pacification, within the tantric practice of the deity Cakrasaṃvara. It opens with homage to Cakrasaṃvara and then gives practical instructions. The hearth should be white and round, about one cubit across and half as deep, or the rite may be done in a new, unused bowl. Within it the practitioner draws concentric wheels of great bliss, mind, speech, body, and commitment, adorned with emblems such as curved knives and a vajra, with simpler arrangements for the seven-syllable and very abridged versions. The text then turns to preparing the offering substances. It is Toh 1474 in the Tengyur, where it belongs to the tantric commentarial literature, among the many ritual and practice texts of the Cakrasaṃvara cycle.",
+  "pdf": "files/toh1474.pdf",
+  "txt": "files/toh1474.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-19"
  },
  {
   "corpus": "tengyur",
