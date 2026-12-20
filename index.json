@@ -26490,16 +26490,20 @@
   "corpus": "tengyur",
   "toh": 1475,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Dpal bde mchog gi sa tstsha brjod par bya ba",
+  "state": "translated",
+  "title": "The Tsatsa of Glorious Cakrasaṃvara",
   "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "category": "Tantra",
+  "tags": [
+   "Ritual",
+   "Prose",
+   "Mantra"
+  ],
+  "explainer": "This brief ritual text, which might be rendered in English as The Sāccha of Glorious Cakrasaṃvara and is known in Tibetan as Dpal bde mchog gi sāccha, sets out how to make sāccha, the small clay votive images and stupas known in Tibetan as tsha tsha, within the practice of the tantric deity Cakrasaṃvara. Following a Sanskrit-derived title, it guides the practitioner through preparing the clay, bathing, generating the mind of awakening, and visualizing oneself as the deity. It then has the practitioner purify the clay with mantra, invite the buddhas and bodhisattvas, dissolve them into Heruka in union with his consort, and bless the material by repeated recitation of Heruka's mantras. The work is Toh 1475 in the Tengyur, where it belongs among the tantric commentaries and ritual manuals associated with the Cakrasaṃvara cycle.",
+  "pdf": "files/toh1475.pdf",
+  "txt": "files/toh1475.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-20"
  },
  {
   "corpus": "tengyur",
