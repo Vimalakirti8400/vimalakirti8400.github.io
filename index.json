@@ -26509,16 +26509,20 @@
   "corpus": "tengyur",
   "toh": 1476,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Cakrasamvarasadhana",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Means of Accomplishing Cakrasaṃvara",
+  "sanskrit": "Cakrasaṃvarasādhana",
+  "category": "Tantra",
+  "tags": [
+   "Ritual",
+   "Meditation",
+   "Prose"
+  ],
+  "explainer": "The Means of Accomplishing Cakrasaṃvara, known in Sanskrit as the Cakrasaṃvara Sādhana and in Tibetan as Khorlo Dompé Druptap, is a short tantric meditation manual devoted to the deity Cakrasaṃvara. It opens with homage to the glorious Fierce Vajra, whose three bodies are free of the three stains, and then sets out the essential stages of the practice. The yogin first purifies himself and sits facing south, takes a pill of the five nectars, and imagines his surroundings as a great charnel ground filled with crows, owls, jackals, and corpses. He then visualizes himself in the ornamented form of the deity, adorned with jewelry and smeared with ash. The text is Toh 1476 in the Tengyur, where it belongs to the tantra commentary section among the many sādhanas and ritual works of the Cakrasaṃvara cycle.",
+  "pdf": "files/toh1476.pdf",
+  "txt": "files/toh1476.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-21"
  },
  {
   "corpus": "tengyur",
