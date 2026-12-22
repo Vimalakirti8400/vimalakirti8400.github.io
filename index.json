@@ -26528,16 +26528,19 @@
   "corpus": "tengyur",
   "toh": 1477,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sricakrasambaramandalavidhi",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Method for Making the Maṇḍala of Glorious Cakrasaṃvara",
+  "sanskrit": "Śrīcakrasaṃvaramaṇḍalopāyikā",
+  "category": "Tantra",
+  "tags": [
+   "Ritual",
+   "Verse"
+  ],
+  "explainer": "The Method for Making the Maṇḍala of Glorious Cakrasaṃvara, known in Sanskrit as the Śrīcakrasaṃvaramaṇḍalopāyikā and in Tibetan as dpal bde mchog gi dkyil 'khor bya ba'i thabs, is a tantric ritual manual devoted to the maṇḍala rite of the deity Cakrasaṃvara. After paying homage to Cakrasaṃvara and his consort, the author explains that the Cakrasaṃvara Tantra teaches the maṇḍala rite only in condensed form and nowhere presents the empowerment ceremony completely in one place. Out of compassion for disciples, he therefore sets out to expand that teaching in full, drawing on other tantras and supplying the mantras and verses the empowerment requires. The work is Toh 1477 in the Tengyur, where it belongs among the Indian commentarial and ritual treatises on the tantras, specifically those of the Cakrasaṃvara cycle.",
+  "pdf": "files/toh1477.pdf",
+  "txt": "files/toh1477.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-22"
  },
  {
   "corpus": "tengyur",
