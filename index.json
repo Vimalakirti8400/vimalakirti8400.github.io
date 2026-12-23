@@ -26546,16 +26546,20 @@
   "corpus": "tengyur",
   "toh": 1478,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sriherukasadhana",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Means of Accomplishment of Glorious Heruka",
+  "sanskrit": "Śrīherukasādhana",
+  "category": "Tantra",
+  "tags": [
+   "Meditation",
+   "Ritual",
+   "Verse"
+  ],
+  "explainer": "The Means of Accomplishment of Glorious Heruka, known in Sanskrit as Śrīherukasādhana and in Tibetan as Dpal he ru ka'i sgrub thabs, is a tantric meditation manual, or sādhana, setting out the practice of Heruka, the wrathful heroic deity at the heart of the Cakrasaṃvara cycle of Buddhist tantra. The text opens with homage to glorious Vajrasattva and with verses praising Heruka as the wheel-turning sovereign of the ḍākinīs. It also honors Caṇḍālī, the subtle inner fire said to arise from the navel, and the guru through whose kindness this hard-to-find realization becomes accessible. The author then states the aim: to compose a means of accomplishment for fortunate practitioners, drawing on a few essential pith instructions. The work is Toh 1478 in the Tengyur, where it belongs among the tantric commentaries and practice texts associated with the Heruka and Cakrasaṃvara literature.",
+  "pdf": "files/toh1478.pdf",
+  "txt": "files/toh1478.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-23"
  },
  {
   "corpus": "tengyur",
