@@ -26565,16 +26565,20 @@
   "corpus": "tengyur",
   "toh": 1479,
   "suffix": "",
-  "state": "awaiting",
-  "title": "Sricakrasamvaramandalamangalagatha",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "Verses of Auspiciousness for the Maṇḍala of Glorious Cakrasaṃvara",
+  "sanskrit": "Śrīcakrasaṃvaramaṇḍalamaṅgalagāthā",
+  "category": "Tantra",
+  "tags": [
+   "Verse",
+   "Ritual",
+   "Devotional"
+  ],
+  "explainer": "Verses of Auspiciousness for the Maṇḍala of Glorious Cakrasaṃvara, known in Sanskrit as Śrī Cakrasaṃvara Maṇḍala Maṅgala Gāthā, is a short devotional poem in the tantric tradition of Cakrasaṃvara. After an opening homage, it moves through the maṇḍala in a series of verses, each invoking the auspiciousness found in one part of it. It begins with Heruka, the blazing and terrifying king, united with Vārāhī, who embodies wisdom, and then turns to the four mothers of the families on the lotus petals of the four directions, gazing upon the hero's four faces, and to the lotus rim adorned with a garland of curved knives. Each stanza closes with the refrain asking that, by that truth, auspiciousness may abide in Saṃvara. The text is Toh 1479 in the Tengyur, where it belongs among the tantric treatises and ritual compositions associated with the Cakrasaṃvara cycle.",
+  "pdf": "files/toh1479.pdf",
+  "txt": "files/toh1479.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-24"
  },
  {
   "corpus": "tengyur",
