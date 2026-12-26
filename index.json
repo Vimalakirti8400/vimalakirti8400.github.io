@@ -12997,16 +12997,20 @@
   "corpus": "kangyur",
   "toh": 746,
   "suffix": "",
-  "state": "awaiting",
-  "title": "The great tantra of supreme knowledge",
-  "sanskrit": "",
-  "category": "",
-  "tags": [],
-  "explainer": "",
-  "pdf": "",
-  "txt": "",
+  "state": "translated",
+  "title": "The Noble Great Tantra of the Supreme Vidyā",
+  "sanskrit": "Āryavidyottamamahātantra",
+  "category": "Tantra",
+  "tags": [
+   "Ritual",
+   "Mantra",
+   "Prose"
+  ],
+  "explainer": "The Noble Great Tantra of the Supreme Vidyā, known in Sanskrit as the Āryavidyottama Mahātantra and in Tibetan as Pakpa Rigpa Chok gi Gyü Chenpo, is a Buddhist tantra presented as a discourse of the Buddha. It opens at Śrāvastī, in Prince Jeta's Grove, where the bodhisattva Vajrapāṇi and then Avalokiteśvara arrive, each surrounded by countless vidyās, the female embodiments of mantric knowledge, to join the Buddha's assembly. The term vidyā refers both to these deities and to the spells and incantations associated with them, so the work centers on such mantras and the ritual practices connected to them. It is Toh 746 in the Kangyur, where it belongs to the tantra collection and is generally counted among the action tantras, or Kriyātantra, which emphasize ritual, recitation, and outward observance.",
+  "pdf": "files/toh746.pdf",
+  "txt": "files/toh746.txt",
   "link84000": "",
-  "date": ""
+  "date": "2026-12-26"
  },
  {
   "corpus": "kangyur",
